@@ -1,0 +1,1027 @@
+< copy z from stdin;\n\\.\n\nE'a' a\naE'a' (1)end;$a$ ; $b$ ; $a$\n
+> copyzfromstdin
+> E'a'aaE'a'(1)end
+> $a$;$b$;$a$
+< select 2;end 
+> select2
+> end
+< copy z from stdin;\n\\.\n E'a' /* a;b */\n
+> copyzfromstdin
+> E'a'/*a;b*/
+< -- x;\n\na$b$c select 1 "begin $a$ ; $b$ ; $a$"a;""b" 
+> a$b$cselect1"begin$a$;$b$;$a$"a
+> ""b"
+< case when 1 then 2 end\n/* a /* ; */ ; */a$b$c\n"a;b" --1\n5--1\ncreate function f() returns int begin atomic select case when true then 1 end; select 2; end create table begin_x(a int) 
+> casewhen1then2end/*a/*;*/;*/a$b$c"a;b"--15--1createfunctionf()returnsintbeginatomicselectcasewhentruethen1end
+> select2
+> endcreatetablebegin_x(aint)
+< ñ; 'a;b'/\nE'a' ;
+> ñ
+> 'a;b'/E'a'
+< [ "a;b";\n; */ ;E'a' "a;""b" 
+> ["a;b"
+> */
+> E'a'"a;""b"
+< [select B'1;'a$b$ccreate or replace procedure p() begin atomic select 1; endas\ncommit;
+> [selectB'1;'a$b$ccreateorreplaceprocedurep()beginatomicselect1
+> endascommit
+< create table begin_x(a int) #\ncreate or replace procedure p() begin atomic select 1; end $\n
+> createtablebegin_x(aint)#createorreplaceprocedurep()beginatomicselect1
+> end$
+< case when 1 then 2 end\ncase when 1 then 2 end $$ ; $$ commit; begin 
+> casewhen1then2endcasewhen1then2end$$;$$commit
+> begin
+< as\n*/\n$"a;b" "a;""b" copy (select 1) to stdout; /*
+> as*/$"a;b""a;""b"copy(select1)tostdout
+! sin cerrar
+< select 2\nend;1 
+> select2end
+> 1
+< select 1\ncopy z from stdin;\n1\ta;b\n'x\n\\.\n select U&'a;b' begin
+> select1copyzfromstdin
+> 1a
+> b'x\\.selectU&'a
+> b'begin
+< ñ; $$ ; $$
+> ñ
+> $$;$$
+< end; ,`"a;b"\n#\n
+> end
+> ,`"a;b"#
+< create table begin_x(a int)\ncreate or replace procedure p() begin atomic select 1; endé\n
+> createtablebegin_x(aint)createorreplaceprocedurep()beginatomicselect1
+> endé
+< copy z from stdin;\n\\.\n copy z from stdin;\n\\.\n create table begin_x(a int) /*\nbegin (1) copy (select 1) to stdout;\ncase when 1 then 2 end\nend;
+> copyzfromstdin
+> copyzfromstdin
+> createtablebegin_x(aint)/*begin(1)copy(select1)tostdout;casewhen1then2endend
+< select 1\n'it''s;'create table begin_x(a int)\ncasecreate function f() returns int begin atomic select case when true then 1 end; select 2; end)end;\n$1\n/ 
+> select1'it''s;'createtablebegin_x(aint)casecreatefunctionf()returnsintbeginatomicselectcasewhentruethen1end
+> select2
+> end)end
+> $1/
+< ;  end; create rule r as on insert to z do (select 1; select 2) case =1 a */ ñ; \n 
+> end
+> createrulerasoninserttozdo(select1;select2)case=1a*/ñ
+< # ;\n\n"a;b"\n(1) abegin ;  \n
+> #
+> "a;b"(1)abegin
+< commit; , -- x;\n $a$ $$ E'a\\';b' $a$ a# 
+> commit
+> ,--x;$a$$$E'a\\';b'$a$a#
+< "a;""b"\n; \nselect B'1;' create or replace procedure p() begin atomic select 1; end1$$;$$\na$b$c create rule r as on insert to z do (select 1; select 2)\n/* create rule r as on insert to z do (select 1; select 2) 
+> "a;""b"
+> selectB'1;'createorreplaceprocedurep()beginatomicselect1
+> end1$$
+> $$a$b$ccreaterulerasoninserttozdo(select1;select2)/*createrulerasoninserttozdo(select1;select2)
+< 'it''s;'\n case ;;  create\n/* a /* ; */ ; */ 
+> 'it''s;'case
+> create/*a/*;*/;*/
+< # create or replace procedure p() begin atomic select 1; end ;E'a' 
+> #createorreplaceprocedurep()beginatomicselect1;end
+> E'a'
+< 1$$;$$ $$ ; $$ create $ copy z from stdin;\n1\ta;b\n'x\n\\.\n 1$$;$$ commit;select U&'a;b' 
+> 1$$;$$$$;$$create$copyzfromstdin
+> 1a
+> b'x\\.1$$;$$commit;selectU&'a
+> b'
+< caseE'a\\';b'\n
+> caseE'a\\'
+> b'
+<  \né\n; /*;*/\ncreate rule r as on insert to z do (select 1; select 2) ; select 2\ncreate\n-1\n
+> é
+> createrulerasoninserttozdo(select1;select2)
+> select2create-1
+< create rule r as on insert to z do (select 1; select 2)/* a /* ; */ ; */\n; 'a;b' a$b$c 
+> createrulerasoninserttozdo(select1;select2)/*a/*;*/;*/
+> 'a;b'a$b$c
+< copy z from stdin;\n\\.\n\nbegin 
+> copyzfromstdin
+> begin
+< \n 5--1 copy z from stdin;\n1\ta;b\n'x\n\\.\n [ copy (select 1) to stdout; 
+> 5--1copyzfromstdin;1a
+> b'x\\.[copy(select1)tostdout
+< casecopy z from stdin;\n\\.\n ) (1)select 1 ] copy (select 1) to stdout; ) copy z from stdin;\n1\ta;b\n'x\n\\.\n
+> casecopyzfromstdin
+> )(1)select1]copy(select1)tostdout
+> )copyzfromstdin
+< $$\na$b$c$'\nas /*-1E'a' create function f() returns int as $$ select 1; $$ language sql\n
+> $$a$b$c$'as/*-1E'a'createfunctionf()returnsintas$$select1
+> $$languagesql
+< end;\nselect 1 
+> end
+> select1
+< 'a;b' copy z from stdin;\n\\.\n end; end\n */ a$b$c $$\n
+> 'a;b'copyzfromstdin
+> end
+> end*/a$b$c$$
+< =1 a *  \n;\ncreate rule r as on insert to z do (select 1; select 2)create rule r as on insert to z do (select 1; select 2)select 1 end; 
+> =1a*
+> createrulerasoninserttozdo(select1;select2)createrulerasoninserttozdo(select1;select2)select1end
+< copy z (a) from stdin with (format text);\n1;2\n\\.\n) end 1 copy z from stdin;\n1\ta;b\n'x\n\\.\na "a;b"\n
+> copyz(a)fromstdinwith(formattext)
+> )end1copyzfromstdin
+> 1a
+> b'x\\.a"a;b"
+< select 1\n; ; $\n"a;b" create function f() returns int as $$ select 1; $$ language sql )
+> select1
+> $"a;b"createfunctionf()returnsintas$$select1;$$languagesql)
+< --1\ncopy z from stdin;\n1\ta;b\n'x\n\\.\n --1 create function f() returns int begin atomic select case when true then 1 end; select 2; end commit;\n,case when 1 then 2 end
+> copyzfromstdin
+> ,casewhen1then2end
+< (1)$a$ ; $b$ ; $a$ select B'1;'\n;=1 5--1copy z from stdin;\n1\ta;b\n'x\n\\.\n a$b$c\n  
+> (1)$a$;$b$;$a$selectB'1;'
+> =15--1copyzfromstdin;1a
+> b'x\\.a$b$c
+< as\n; a$b$c -1 
+> as
+> a$b$c-1
+< ; \nbegin\nñ;\n/*\nE'a'\na\nbegin\na$b$c; 
+> beginñ
+! sin cerrar
+< /*;*/\ncreate table begin_x(a int) é' ` /*;*/'it''s;'\n
+> createtablebegin_x(aint)é'`/*;*/'it''s
+> '
+< $ copy z (a) from stdin with (format text);\n1;2\n\\.\n , select B'1;'\n# 'it''s;' 
+> $copyz(a)fromstdinwith(formattext)
+> ,selectB'1;'#'it''s;'
+< ; , \n*/ $a$ ; $b$ ; $a$ end ;  create function f() returns int begin atomic select case when true then 1 end; select 2; end create\n
+> ,*/$a$;$b$;$a$end
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;endcreate
+< $$ ; $$ ; --;y\nend [$a$ 'it''s;'\n
+> $$;$$
+> end[$a$'it''s;'
+< $1 copy (select 1) to stdout;\nñ; (1)\n1copy z from stdin;\n\\.\n create function f() returns int begin atomic select case when true then 1 end; select 2; end\n
+> $1copy(select1)tostdout
+> ñ
+> (1)1copyzfromstdin
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end
+< case when 1 then 2 end copy z from stdin;\n1\ta;b\n'x\n\\.\n copy z from stdin;\n\\.\n(select 1 ;a /* a /* ; */ ; */ 
+> casewhen1then2endcopyzfromstdin
+> 1a
+> b'x\\.copyzfromstdin;\\.(select1;a/*a/*;*/;*/
+< 'it''s;' ;\nselect 2 ; select 2 -1\n
+> 'it''s;'
+> select2
+> select2-1
+< select B'1;' create or replace procedure p() begin atomic select 1; end\n1 ;\n$ [(1)\n
+> selectB'1;'createorreplaceprocedurep()beginatomicselect1
+> end1
+> $[(1)
+< '\\'; (\n$$ */ select B'1;'\n; create function f() returns int begin atomic select case when true then 1 end; select 2; end
+> '\\'
+> ($$*/selectB'1;';createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end
+< select 2\ncase when 1 then 2 end\n* ;copy z from stdin;\n\\.\n\ncreate function f() returns int begin atomic select case when true then 1 end; select 2; end ;\n;( 
+> select2casewhen1then2end*
+> copyzfromstdin
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end
+> (
+< create function f() returns int begin atomic select case when true then 1 end; select 2; end  end; case when 1 then 2 end\nas# * begin 
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;endend
+> casewhen1then2endas#*begin
+< E'a\\';b' case;select U&'a;b'\nñ; create or replace procedure p() begin atomic select 1; end (1)\n
+> E'a\\';b'case
+> selectU&'a;b'ñ
+> createorreplaceprocedurep()beginatomicselect1;end(1)
+< "$$ ; $$\n"ñ; end;a$b$c create function f() returns int begin atomic select case when true then 1 end; select 2; end copy z from stdin;\n\\.\n 
+> "$$;$$"ñ
+> end
+> a$b$ccreatefunctionf()returnsintbeginatomicselectcasewhentruethen1end
+> select2
+> endcopyzfromstdin
+< ; create rule r as on insert to z do (select 1; select 2)\ncopy z from stdin;\n1\ta;b\n'x\n\\.\n $a$ \n "a;b" ]\n=1\nselect 2 
+> createrulerasoninserttozdo(select1;select2)copyzfromstdin
+> 1a
+> b'x\\.$a$"a;b"]=1select2
+< ; #ñ;/* a /* ; */ ; */\n$$1e'\\\\' 
+> #ñ
+> $$1e'\\\\'
+< "a;b"\nas create or replace procedure p() begin atomic select 1; end\nE'a\\';b'\nbegin atomic\n\n commit; 
+> "a;b"ascreateorreplaceprocedurep()beginatomicselect1
+> endE'a\\';b'beginatomiccommit
+< select 2 ;  as\nE'a'\n
+> select2
+> asE'a'
+< commit; /* a /* ; */ ; */\n$create function f() returns int begin atomic select case when true then 1 end; select 2; end , $1
+> commit
+> $createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end,$1
+< ; as ñ;\n; $1\n
+> asñ
+> $1
+< =1copy z from stdin;\n1\ta;b\n'x\n\\.\ncopy (select 1) to stdout;"\nend 
+> =1copyzfromstdin
+> 1a
+> b'x\\.copy(select1)tostdout;"end
+< [ ;(1)$1 create table begin_x(a int)
+> [
+> (1)$1createtablebegin_x(aint)
+< create rule r as on insert to z do (select 1; select 2)   create or replace procedure p() begin atomic select 1; end \n\n/*;*/\nendcreate function f() returns int begin atomic select case when true then 1 end; select 2; end
+> createrulerasoninserttozdo(select1;select2)createorreplaceprocedurep()beginatomicselect1
+> end/*;*/endcreatefunctionf()returnsintbeginatomicselectcasewhentruethen1end
+> select2
+> end
+< ñ;\n=1\n
+> ñ
+> =1
+< [;\n/*;*/\n=1 begin\n'\\'
+> [
+> =1begin'\\'
+< select 2create or replace procedure p() begin atomic select 1; endas1$$;$$ (1)begin create or replace procedure p() begin atomic select 1; end */ 
+> select2createorreplaceprocedurep()beginatomicselect1
+> endas1$$
+> $$(1)begincreateorreplaceprocedurep()beginatomicselect1;end*/
+< ; ; 1\nñ;'it''s;' 1$$;$$\n;\n'it''s;' #
+> 1ñ
+> 'it''s;'1$$;$$
+> 'it''s;'#
+< \n`\ncopy z from stdin;\n\\.\ncreate or replace procedure p() begin atomic select 1; end\nselect 1\n
+> `copyzfromstdin
+> createorreplaceprocedurep()beginatomicselect1;endselect1
+< /\ncopy (select 1) to stdout;\n;*/\n/* a /* ; */ ; */(1)*\n
+> /copy(select1)tostdout
+> *//*a/*;*/;*/(1)*
+< \n\n[;\n/* a /* ; */ ; */ ' create function f() returns int as $$ select 1; $$ language sql case when 1 then 2 end E'a' /* a;b */ 
+> [
+> 'createfunctionf()returnsintas$$select1;$$languagesqlcasewhen1then2endE'a'/*a;b*/
+< create function f() returns int begin atomic select case when true then 1 end; select 2; end $$ ; $$ "a;""b"; \n=1 --;y\n create table begin_x(a int)\n*/\n
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end$$;$$"a;""b"
+> =1--;ycreatetablebegin_x(aint)*/
+< ; \n ñ;\n;\nselect B'1;' '\\' commit; 
+> ñ
+> selectB'1;''\\'commit
+< end;\nñ;\n--1\n;1$$;$$\nselect B'1;'\ncopy z from stdin;\n\\.\n case\nselect 2
+> end
+> ñ
+> 1$$;$$selectB'1;'copyzfromstdin
+> caseselect2
+< ;/\ne'\\\\' 1$$;$$\ncopy (select 1) to stdout; $a$ $1  -1
+> /e'\\\\'1$$;$$copy(select1)tostdout
+> $a$$1-1
+< $a$$$ ; $$$a$ ; $b$ ; $a$\n\n -1\n*/$$ 'a;b' 
+> $a$$$;$$$a$
+> $b$;$a$-1*/$$'a;b'
+< copy (select 1) to stdout;\n$a$ 5--1  E'a' ]\nbegin\nE'a\\';b' ñ;
+> copy(select1)tostdout
+> $a$5--1E'a']beginE'a\\';b'ñ
+< $a$ ; $b$ ; $a$# commit;\n5--1 
+> $a$;$b$;$a$#commit
+> 5--1
+< $1 'it''s;' commit; begin atomic* create rule r as on insert to z do (select 1; select 2)\n$ create or replace procedure p() begin atomic select 1; end\n'\n
+> $1'it''s;'commit
+> beginatomic*createrulerasoninserttozdo(select1;select2)$createorreplaceprocedurep()beginatomicselect1
+> end'
+< $$ ; $$\n\n'a;b' copy z from stdin;\n1\ta;b\n'x\n\\.\n "a;""b" $select U&'a;b' é[ 
+> $$;$$'a;b'copyzfromstdin
+> "a;""b"$selectU&'a;b'é[
+< select 1 ' ,'a;b' /*\n1 
+> select1','a
+> b'/*1
+< copy (select 1) to stdout; '\\'' $a$ ; $b$ ; $a$"a;""b"\n'\\' create\ncreate\n \n
+> copy(select1)tostdout
+> '\\''$a$;$b$;$a$"a;""b"'create
+< copy z from stdin;\n1\ta;b\n'x\n\\.\n commit; ;-1 case\nbegin atomic "a;b" create table begin_x(a int) ;
+> copyzfromstdin
+> commit
+> -1casebeginatomic"a;b"createtablebegin_x(aint)
+< #select 2 ñ;-1 $$ copy z from stdin;\n\\.\na end )
+> #select2ñ
+> -1$$copyzfromstdin;\\.aend)
+< 5--1\na\ncreate or replace procedure p() begin atomic select 1; end--1 / ;5--1 
+> 5--1acreateorreplaceprocedurep()beginatomicselect1
+> end--1/;5--1
+< create function f() returns int begin atomic select case when true then 1 end; select 2; end\n--;y\n ;'it''s;' create $$ ; $$ a 
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end--;y
+> 'it''s;'create$$;$$a
+< '\\' ; \ncreate"a;""b" '\\' ' \n $a$ ; $b$ ; $a$ 5--1
+> '\\'
+> create"a;""b"'\\''$a$;$b$;$a$5--1
+< create function f() returns int as $$ select 1; $$ language sql;\n=1\n1\nselect B'1;'\n/ copy z from stdin;\n\\.\n\n--1 
+> createfunctionf()returnsintas$$select1;$$languagesql
+> =11selectB'1;'/copyzfromstdin
+< end; case when 1 then 2 end ; a$b$c\na copy (select 1) to stdout; ; \n
+> end
+> casewhen1then2end
+> a$b$cacopy(select1)tostdout
+< --;y\n create\ncopy z from stdin;\n1\ta;b\n'x\n\\.\n ; '\\'\n'\\'\n
+> createcopyzfromstdin
+> 1a
+> b'x\\.;''\\'
+< ñ;e'\\\\'\n,\nbegin atomic begin atomic ; ] \n 
+> ñ
+> e'\\\\',beginatomicbeginatomic
+> ]
+< a'\\'$$ 1$$;$$\n$$\n$a$ "a;""b" 
+> a'\\'$$1$$
+> $$$$$a$"a;""b"
+< case -1 copy z from stdin;\n1\ta;b\n'x\n\\.\n 
+> case-1copyzfromstdin
+> 1a
+> b'x\\.
+< a$b$c\ncreate function f() returns int begin atomic select case when true then 1 end; select 2; end case when 1 then 2 end ; 
+> a$b$ccreatefunctionf()returnsintbeginatomicselectcasewhentruethen1end
+> select2
+> endcasewhen1then2end
+< copy z (a) from stdin with (format text);\n1;2\n\\.\n1 as(1)end; create function f() returns int begin atomic select case when true then 1 end; select 2; end 
+> copyz(a)fromstdinwith(formattext)
+> 1as(1)end
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end
+< \n1\n;  */ ''a\\'select B'1;' */; \n
+> 1
+> */''a
+< ñ;` 
+> ñ
+> `
+<   "a;""b"\ncreate function f() returns int begin atomic select case when true then 1 end; select 2; end  \n\n ; #) 
+> "a;""b"createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end
+> #)
+< =1\n;/*\n/ $a$ create'a\\'$$\n
+> =1
+! sin cerrar
+<   ;' ; --1/* a /* ; */ ; */'it''s;' 
+> ';--1/*a/*;*/;*/'it''s
+> '
+< copy z from stdin;\n\\.\n\n\n $$ ; $$ create function f() returns int as $$ select 1; $$ language sql\n(1) select U&'a;b'end;
+> copyzfromstdin
+> $$;$$createfunctionf()returnsintas$$select1;$$languagesql(1)selectU&'a;b'end
+< copy z from stdin;\n1\ta;b\n'x\n\\.\na $$ ; $$\nbegin atomic\ncreate rule r as on insert to z do (select 1; select 2)\n
+> copyzfromstdin
+> a$$;$$beginatomiccreaterulerasoninserttozdo(select1;select2)
+< /* a /* ; */ ; */ ' 'a;b'   "a;""b" \n --;y\n,
+> ''a
+> b'"a;""b"--;y,
+< ; ;select U&'a;b'\n;\n'a\\') 
+> selectU&'a;b'
+> 'a\\')
+< ;\n*/ ;copy (select 1) to stdout; $a$ ; $b$ ; $a$ \n
+> */
+> copy(select1)tostdout
+> $a$;$b$;$a$
+< / ;\n` /*;*/ as` -1end; copy z (a) from stdin with (format text);\n1;2\n\\.\n
+> /
+> `/*;*/as`-1end
+> copyz(a)fromstdinwith(formattext)
+< select U&'a;b' $$ ; $$ begin atomic ;\n$$ ; $$'a;b' \n ) 
+> selectU&'a;b'$$;$$beginatomic
+> $$;$$'a;b')
+< / ; 'a;b' 'it''s;' create or replace procedure p() begin atomic select 1; end\n
+> /
+> 'a;b''it''s;'createorreplaceprocedurep()beginatomicselect1;end
+< end; ; e'\\\\',\n--;y\n copy (select 1) to stdout;\n
+> end
+> e'\\\\',--;ycopy(select1)tostdout
+< select 1\nend; E'a' create function f() returns int begin atomic select case when true then 1 end; select 2; end case when 1 then 2 end
+> select1end
+> E'a'createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;endcasewhen1then2end
+< '\\' copy z from stdin;\n1\ta;b\n'x\n\\.\nbegin atomic a$b$ccreate rule r as on insert to z do (select 1; select 2);\n$$ ; $$ )
+> '\\'copyzfromstdin
+> beginatomica$b$ccreaterulerasoninserttozdo(select1;select2)
+> $$;$$)
+< copy z from stdin;\n\\.\n select 1 /* a;b */\n; select B'1;'\n-- x;\n/*;*/ /*;*/
+> copyzfromstdin
+> select1/*a;b*/
+> selectB'1;'--x;/*;*//*;*/
+< 'a\\'\ne'\\\\' ' E'a\\';b' end "copy z (a) from stdin with (format text);\n1;2\n\\.\n copy z from stdin;\n\\.\n
+> 'a\\'e'\\\\''E'a1
+> 2copyzfromstdin
+< (1)\n; --;y\n1$$;$$/*;*/;e'\\\\' 
+> (1)
+> 1$$;$$/*;*/
+> e'\\\\'
+< commit;'a;b' `\n\n ; 
+> commit
+> 'a;b'`
+< copy z from stdin;\n1\ta;b\n'x\n\\.\n create table begin_x(a int)) 
+> copyzfromstdin
+> createtablebegin_x(aint))
+< 1=1 case when 1 then 2 endend1 commit;\nselect B'1;' '\n
+> 1=1casewhen1then2endend1commit
+> selectB'1;''
+< create rule r as on insert to z do (select 1; select 2) *commit; / '\\' create\ncreate or replace procedure p() begin atomic select 1; end [ create function f() returns int as $$ select 1; $$ language sql\n
+> createrulerasoninserttozdo(select1;select2)*commit
+> /'\\'createcreateorreplaceprocedurep()beginatomicselect1
+> end[createfunctionf()returnsintas$$select1;$$languagesql
+< case when 1 then 2 end\n;\n;  create\n'\\'case\ncopy z from stdin;\n1\ta;b\n'x\n\\.\ncopy z (a) from stdin with (format text);\n1;2\n\\.\n\n$ 
+> casewhen1then2end
+> create'\\'casecopyzfromstdin
+> 1a
+> b'x\\.copyz(a)fromstdinwith(formattext);1;2\\.$
+< case ] E'a\\';b'\ncreate or replace procedure p() begin atomic select 1; end 
+> case]E'a\\';b'createorreplaceprocedurep()beginatomicselect1
+> end
+< é ; \ncreate function f() returns int begin atomic select case when true then 1 end; select 2; end =1  ; $$\n\n 
+> é
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end=1
+> $$
+< ,create or replace procedure p() begin atomic select 1; end\n,$a$ $1 ; $a$ ; $b$ ; $a$ [
+> ,createorreplaceprocedurep()beginatomicselect1;end,$a$$1;$a$
+> $b$;$a$[
+< select 2\n)copy z from stdin;\n1\ta;b\n'x\n\\.\n\n;\n=1create function f() returns int as $$ select 1; $$ language sql 
+> select2)copyzfromstdin
+> 1a
+> b'x\\.;=1createfunctionf()returnsintas$$select1;$$languagesql
+< select U&'a;b' case when 1 then 2 endcopy z from stdin;\n1\ta;b\n'x\n\\.\n commit;; -1 copy z from stdin;\n1\ta;b\n'x\n\\.\n\n
+> selectU&'a;b'casewhen1then2endcopyzfromstdin
+> 1a
+> b'x\\.commit;;-1copyzfromstdin;1a;b'x
+< 'a;b' ; ` create function f() returns int as $$ select 1; $$ language sqlas 
+> 'a;b'
+> `createfunctionf()returnsintas$$select1;$$languagesqlas
+< create or replace procedure p() begin atomic select 1; end#\n=1 create table begin_x(a int) copy z from stdin;\n1\ta;b\n'x\n\\.\n 5--1\n
+> createorreplaceprocedurep()beginatomicselect1;end#=1createtablebegin_x(aint)copyzfromstdin
+> 1a
+> b'x\\.5--1
+< end; create function f() returns int begin atomic select case when true then 1 end; select 2; end 
+> end
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end
+< case ;\n,\ncase / /* a /* ; */ ; */)\ne'\\\\'select 1 
+> case
+> ,case//*a/*;*/;*/)e'\\\\'select1
+< ;copy (select 1) to stdout;\n$1#\nbegin\ncreate function f() returns int begin atomic select case when true then 1 end; select 2; end\n=1-1 select B'1;' 
+> copy(select1)tostdout
+> $1#begincreatefunctionf()returnsintbeginatomicselectcasewhentruethen1end
+> select2
+> end=1-1selectB'1;'
+< begin atomic\nas\nE'a'select U&'a;b' / ;\n;create function f() returns int begin atomic select case when true then 1 end; select 2; end begin atomic
+> beginatomicasE'a'selectU&'a;b'/
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;endbeginatomic
+< "a;b" as e'\\\\' ; 'a\\'5--1
+> "a;b"ase'\\\\'
+> 'a\\'5--1
+< copy (select 1) to stdout;\ncreate function f() returns int as $$ select 1; $$ language sql\n
+> copy(select1)tostdout
+> createfunctionf()returnsintas$$select1;$$languagesql
+< ]\ncommit; end\n, begin\n
+> ]commit
+> end,begin
+< $ copy (select 1) to stdout;E'a\\';b' as E'a'"\n; 
+> $copy(select1)tostdout
+> E'a\\';b'asE'a'"
+< é copy (select 1) to stdout; $a$ ` copy z from stdin;\n\\.\n select 2\n;
+> écopy(select1)tostdout
+> $a$`copyzfromstdin;\\.select2
+< end; create or replace procedure p() begin atomic select 1; end $a$ ; $b$ ; $a$/* a /* ; */ ; */\n(1) $a$ "a;b"E'a\\';b' $1
+> end
+> createorreplaceprocedurep()beginatomicselect1;end$a$;$b$;$a$/*a/*;*/;*/(1)$a$"a;b"E'a\\';b'$1
+< copy z from stdin;\n\\.\n copy z from stdin;\n1\ta;b\n'x\n\\.\n $a$ create function f() returns int begin atomic select case when true then 1 end; select 2; end5--1
+> copyzfromstdin
+> copyzfromstdin
+> $a$createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end5--1
+< commit;\n  * E'a'1$$;$$\n
+> commit
+> *E'a'1$$;$$
+< `$$ ; $$  \n;  E'a\\';b' select B'1;'ñ;=1\n
+> `$$;$$
+> E'a\\';b'selectB'1;'ñ
+> =1
+< create function f() returns int begin atomic select case when true then 1 end; select 2; end é;' 
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;endé
+> '
+< ñ;begin atomic/ ;'it''s;' (1)\ncreate function f() returns int as $$ select 1; $$ language sqlcreate function f() returns int as $$ select 1; $$ language sql
+> ñ
+> beginatomic/
+> 'it''s;'(1)createfunctionf()returnsintas$$select1;$$languagesqlcreatefunctionf()returnsintas$$select1;$$languagesql
+< copy (select 1) to stdout; -- x;\n =1\n;--;y\n\n/* a;b */create rule r as on insert to z do (select 1; select 2)
+> copy(select1)tostdout
+> =1
+> createrulerasoninserttozdo(select1;select2)
+< commit; $1\n5--1'a\\' 
+> commit
+> $15--1'a\\'
+< copy z (a) from stdin with (format text);\n1;2\n\\.\n\n1'a;b''it''s;' a\n$
+> copyz(a)fromstdinwith(formattext)
+> 1'a;b''it''s;'a$
+< ` select 2 $1 ; $$"\n
+> `select2$1
+> $$"
+< é \n */ ; create rule r as on insert to z do (select 1; select 2)$a$
+> é*/
+> createrulerasoninserttozdo(select1;select2)$a$
+< * create rule r as on insert to z do (select 1; select 2) "a;""b" begin 'a;b' */\ncreate function f() returns int begin atomic select case when true then 1 end; select 2; end
+> *createrulerasoninserttozdo(select1;select2)"a;""b"begin'a;b'*/createfunctionf()returnsintbeginatomicselectcasewhentruethen1end
+> select2
+> end
+< select 1\n-1 ` ;\nselect 1\n/* a /* ; */ ; */ ; '$1\n
+> select1-1`
+> select1/*a/*;*/;*/
+> '$1
+< begin [/* a;b */\n; \n;$$\n1 $1 commit;
+> begin[/*a;b*/
+> $$1$1commit
+< 'a\\' $$E'a\\';b' create function f() returns int as $$ select 1; $$ language sql
+> 'a\\'$$E'a\\';b'createfunctionf()returnsintas$$select1
+> $$languagesql
+< "a;b"\ncase begin \n;\n' as$a$ ; $b$ ; $a$ 
+> "a;b"casebegin
+> 'as$a$;$b$;$a$
+< select B'1;'ñ;'it''s;'select 1 /*;*/ select 1 
+> selectB'1;'ñ
+> 'it''s;'select1/*;*/select1
+< create table begin_x(a int) ; "a;b"1$$;$$\ncopy (select 1) to stdout;'it''s;' E'a' 
+> createtablebegin_x(aint)
+> "a;b"1$$;$$copy(select1)tostdout
+> 'it''s;'E'a'
+< create /* a /* ; */ ; */ create or replace procedure p() begin atomic select 1; end
+> create/*a/*;*/;*/createorreplaceprocedurep()beginatomicselect1
+> end
+< =1*/;'$\n$1copy z from stdin;\n\\.\n\n
+> =1*/
+> '$$1copyzfromstdin;\\.
+< #select U&'a;b' ; 'it''s;' 'a;b' 'a;b'\nas$$ ; $$
+> #selectU&'a;b'
+> 'it''s;''a;b''a;b'as$$
+> $$
+< ,\n*/\ncreate table begin_x(a int)\n;\nend\n/*;*// $$ ; $$\n
+> ,*/createtablebegin_x(aint)
+> end/*;*//$$;$$
+< 5--1 select U&'a;b' create function f() returns int as $$ select 1; $$ language sql -- x;\n\ncase when 1 then 2 end\n$1,end;'\\'\n
+> 5--1selectU&'a;b'createfunctionf()returnsintas$$select1;$$languagesql--x;casewhen1then2end$1,end
+> '\\'
+< $ select U&'a;b'\n'a;b' copy z from stdin;\n1\ta;b\n'x\n\\.\n é ;\nend;$a$ ; $b$ ; $a$ 
+> $selectU&'a;b''a;b'copyzfromstdin
+> 1a
+> b'x\\.é;end;$a$;$b$;$a$
+< */\n` create or replace procedure p() begin atomic select 1; end copy z from stdin;\n\\.\n a$b$c\ncreate function f() returns int as $$ select 1; $$ language sql\n/* /* a /* ; */ ; */\n$$ ; $$
+> */`createorreplaceprocedurep()beginatomicselect1;endcopyzfromstdin
+> a$b$ccreatefunctionf()returnsintas$$select1;$$languagesql/*/*a/*;*/;*/$$;$$
+< begin atomic select B'1;'\ncopy (select 1) to stdout;\n" -- x;\n\n;E'a'; '\n
+> beginatomicselectB'1;'copy(select1)tostdout
+> "--x;;E'a';'
+< begin case\n-- x;\n\n'it''s;' create\ncreate or replace procedure p() begin atomic select 1; end as
+> begincase--x;'it''s;'createcreateorreplaceprocedurep()beginatomicselect1
+> endas
+< $\n/end; $ 
+> $/end
+> $
+< copy (select 1) to stdout; /*\ncopy (select 1) to stdout; select B'1;' 
+> copy(select1)tostdout
+! sin cerrar
+< 5--1 /*;*/; 'a;b' copy z from stdin;\n1\ta;b\n'x\n\\.\n 
+> 5--1/*;*/;'a;b'copyzfromstdin;1a
+> b'x\\.
+< $1 copy z (a) from stdin with (format text);\n1;2\n\\.\n\nselect U&'a;b' begin atomic \n ; create table begin_x(a int)\nselect 1\n'\\'
+> $1copyz(a)fromstdinwith(formattext)
+> selectU&'a;b'beginatomic
+> createtablebegin_x(aint)select1'\\'
+< ñ; ( as\ncopy z from stdin;\n1\ta;b\n'x\n\\.\n create table begin_x(a int)\n'\nas ;
+> ñ
+> (ascopyzfromstdin;1a;b'x\\.createtablebegin_x(aint)'as
+< $11$$;$$\n;E'a'
+> $11$$;$$
+> E'a'
+< copy (select 1) to stdout; (\n'it''s;'(\n;  (1) 
+> copy(select1)tostdout
+> ('it''s;'(;(1)
+< create function f() returns int as $$ select 1; $$ language sql--;y\n\ncopy z from stdin;\n1\ta;b\n'x\n\\.\n\n-1 
+> createfunctionf()returnsintas$$select1;$$languagesql--;ycopyzfromstdin
+> 1a
+> b'x\\.-1
+< "a;b" --;y\n a\nE'a\\';b'; /*
+> "a;b"--;yaE'a\\';b'
+! sin cerrar
+< caseselect B'1;'\ne'\\\\' create table begin_x(a int) a create rule r as on insert to z do (select 1; select 2)\n-- x;\n; $ 
+> caseselectB'1;'e'\\\\'createtablebegin_x(aint)acreaterulerasoninserttozdo(select1;select2)--x;
+> $
+< create E'a\\';b'\n] create function f() returns int begin atomic select case when true then 1 end; select 2; end1 -1 end;create table begin_x(a int)create
+> createE'a\\';b']createfunctionf()returnsintbeginatomicselectcasewhentruethen1end
+> select2
+> end1-1end
+> createtablebegin_x(aint)create
+< 'a;b' "a;""b" ;\ncreate table begin_x(a int)\n1\n" =1 ñ; 
+> 'a;b'"a;""b"
+> createtablebegin_x(aint)1"=1ñ
+< é"a;b"; /* a;b */1 ' end\n] /* a /* ; */ ; */
+> é"a;b"
+> 1'end]/*a/*;*/;*/
+< acreate function f() returns int begin atomic select case when true then 1 end; select 2; end\n" 
+> acreatefunctionf()returnsintbeginatomicselectcasewhentruethen1end
+> select2
+> end"
+< copy (select 1) to stdout; as copy z from stdin;\n\\.\n /* a /* ; */ ; */ case when 1 then 2 end 
+> copy(select1)tostdout
+> ascopyzfromstdin
+> casewhen1then2end
+< commit; ] E'a'\ncreate function f() returns int as $$ select 1; $$ language sql,\n\n\n(
+> commit
+> ]E'a'createfunctionf()returnsintas$$select1;$$languagesql,(
+< copy z from stdin;\n1\ta;b\n'x\n\\.\n (\n* 1create$a$\nend; 
+> copyzfromstdin
+> (*1create$a$end
+< ñ;1
+> ñ
+> 1
+< copy (select 1) to stdout;end \n'it''s;'\n'a;b';\ncreate rule r as on insert to z do (select 1; select 2) / \n
+> copy(select1)tostdout
+> end'it''s;''a;b'
+> createrulerasoninserttozdo(select1;select2)/
+< [copy z from stdin;\n\\.\ncreate or replace procedure p() begin atomic select 1; endcopy z from stdin;\n\\.\n\n1 select U&'a;b' select U&'a;b' ] select U&'a;b'
+> [copyzfromstdin
+> createorreplaceprocedurep()beginatomicselect1;endcopyzfromstdin;1selectU&'a;b'selectU&'a;b']selectU&'a;b'
+< select 1 ) a$b$c\n;  create function f() returns int begin atomic select case when true then 1 end; select 2; end\n/*;*/E'a\\';b' 'it''s;'\nñ; 
+> select1)a$b$c
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end/*;*/E'a\\';b''it''s;'ñ
+< ; 1 =1copy z from stdin;\n1\ta;b\n'x\n\\.\n / 
+> 1=1copyzfromstdin
+> 1a
+> b'x\\./
+< begin/   copy z from stdin;\n1\ta;b\n'x\n\\.\n 
+> begin/copyzfromstdin
+> 1a
+> b'x\\.
+< -1create function f() returns int as $$ select 1; $$ language sql1$$;$$ =1 \n\n" $$ 
+> -1createfunctionf()returnsintas$$select1;$$languagesql1$$
+> $$=1"$$
+< end; create rule r as on insert to z do (select 1; select 2) /copy z from stdin;\n1\ta;b\n'x\n\\.\n 
+> end
+> createrulerasoninserttozdo(select1;select2)/copyzfromstdin
+> 1a
+> b'x\\.
+< copy (select 1) to stdout;'a;b' 
+> copy(select1)tostdout
+> 'a;b'
+< ñ;-- x;\n 'it''s;' create( E'a' select 2 
+> ñ
+> 'it''s;'create(E'a'select2
+< case when 1 then 2 end ; select U&'a;b'create function f() returns int as $$ select 1; $$ language sql*/
+> casewhen1then2end
+> selectU&'a;b'createfunctionf()returnsintas$$select1;$$languagesql*/
+< 'a\\'\ncopy z from stdin;\n1\ta;b\n'x\n\\.\n /*;*/ /* a;b */\nselect B'1;' --1 /* a /* ; */ ; */ "a;""b" /
+> 'a\\'copyzfromstdin
+> selectB'1;'--1/*a/*;*/;*/"a;""b"/
+< case when 1 then 2 end\n\n\n/* a;b */case1$$;$$ case when 1 then 2 end\ncreate or replace procedure p() begin atomic select 1; end '\\'\n
+> casewhen1then2end/*a;b*/case1$$
+> $$casewhen1then2endcreateorreplaceprocedurep()beginatomicselect1;end'\\'
+< ;\n\n\n/* a;b */ ; \n)\n; select B'1;' --1create table begin_x(a int)\n
+> )
+> selectB'1;'--1createtablebegin_x(aint)
+< # create function f() returns int as $$ select 1; $$ language sqlcase when 1 then 2 end end ñ; end; ` 
+> #createfunctionf()returnsintas$$select1;$$languagesqlcasewhen1then2endendñ
+> end
+> `
+< copy z (a) from stdin with (format text);\n1;2\n\\.\ncreate"\n'\\'\n"
+> copyz(a)fromstdinwith(formattext)
+> create"'\\'"
+< ;select 2; ; $1 end; case\n
+> select2
+> $1end
+> case
+< "a;b" *; --;y\n copy z from stdin;\n1\ta;b\n'x\n\\.\n $ select 1 [ 
+> "a;b"*
+> copyzfromstdin
+> $select1[
+< create function f() returns int as $$ select 1; $$ language sql copy z from stdin;\n1\ta;b\n'x\n\\.\n\n
+> createfunctionf()returnsintas$$select1;$$languagesqlcopyzfromstdin
+> 1a
+> b'x\\.
+< end $$ create table begin_x(a int)\n$$ ; $$
+> end$$createtablebegin_x(aint)$$
+> $$
+< copy z (a) from stdin with (format text);\n1;2\n\\.\n ñ;\n$$ ; $$]\na$b$c begin\n
+> copyz(a)fromstdinwith(formattext)
+> ñ
+> $$;$$]a$b$cbegin
+< ;/* a /* ; */ ; */ copy z from stdin;\n\\.\n$$ ; $$\n'a\\'E'a' "a;""b" 
+> copyzfromstdin
+> $$;$$'a\\'E'a'"a;""b"
+< ;\ncopy z from stdin;\n\\.\nE'a\\';b' select B'1;'\n(
+> copyzfromstdin
+> E'a\\';b'selectB'1;'(
+< ñ; --1\ncommit;$a$ -1 
+> ñ
+> commit
+> $a$-1
+< 'it''s;'case when 1 then 2 end $$ ; $$copy z from stdin;\n1\ta;b\n'x\n\\.\n ; ' 
+> 'it''s;'casewhen1then2end$$;$$copyzfromstdin
+> 1a
+> b'x\\.;'
+< copy z (a) from stdin with (format text);\n1;2\n\\.\n\n# ñ; '/
+> copyz(a)fromstdinwith(formattext)
+> #ñ
+> '/
+< / case when 1 then 2 endcopy z from stdin;\n1\ta;b\n'x\n\\.\n;create function f() returns int as $$ select 1; $$ language sql\na$b$c\ne'\\\\'\n/*;*/\n--1
+> /casewhen1then2endcopyzfromstdin
+> 1a
+> b'x\\.;createfunctionf()returnsintas$$select1;$$languagesqla$b$ce'/*;*/--1
+< ;\ncreate\n; $1 1$$;$$ --1 é $1\n
+> create
+> $11$$;$$--1é$1
+< create or replace procedure p() begin atomic select 1; end ;\ncommit; 1\n$a$ ; $b$ ; $a$\n( select B'1;'\n
+> createorreplaceprocedurep()beginatomicselect1;end
+> commit
+> 1$a$;$b$;$a$(selectB'1;'
+< end ;\nend; /*
+> end
+> end
+! sin cerrar
+< commit;\n;\n  case; \n'\\' /*;*/ /* a /* ; */ ; */
+> commit
+> case
+> '\\'/*;*//*a/*;*/;*/
+< commit;\ncreate rule r as on insert to z do (select 1; select 2) --1 #\ne'\\\\' 
+> commit
+> createrulerasoninserttozdo(select1;select2)--1#e'\\\\'
+<  1 'a;b' ;\n'a;b' a$b$c\n; /* a;b */
+> 1'a;b'
+> 'a;b'a$b$c
+< "a;""b"\n-1 ñ;\né case\nend;' /[\n
+> "a;""b"-1ñ
+> écaseend
+> '/[
+< */ E'a\\';b'\na* / begin atomiccopy z from stdin;\n\\.\ncase\nselect U&'a;b' 
+> */E'a\\';b'a*/beginatomiccopyzfromstdin
+> caseselectU&'a;b'
+< ;  copy z (a) from stdin with (format text);\n1;2\n\\.\n begin atomic 'a;b' case\ncase when 1 then 2 end --;y\n/--1\n
+> copyz(a)fromstdinwith(formattext)
+> beginatomic'a;b'casecasewhen1then2end--;y/--1
+< ;/*;*/end; #/* a /* ; */ ; */; ;  ñ;\nE'a'\n
+> end
+> #/*a/*;*/;*/
+> ñ
+> E'a'
+< 1$$;$$\n  commit; create function f() returns int as $$ select 1; $$ language sql\n\n\n5--1 end\ncopy (select 1) to stdout; */ 
+> 1$$;$$commit
+> createfunctionf()returnsintas$$select1;$$languagesql5--1endcopy(select1)tostdout
+> */
+< ;  begin copy z from stdin;\n1\ta;b\n'x\n\\.\n E'a'\ncopy z (a) from stdin with (format text);\n1;2\n\\.\n ` 
+> begincopyzfromstdin
+> 1a
+> b'x\\.E'a'copyz(a)fromstdinwith(formattext);1;2\\.`
+< ñ; case when 1 then 2 end begin begin\nend commit;=1
+> ñ
+> casewhen1then2endbeginbeginendcommit
+> =1
+< create create(1) ] ]select B'1;'\nend; ;" 
+> createcreate(1)]]selectB'1;'end
+> "
+< copy z from stdin;\n1\ta;b\n'x\n\\.\n 1$$;$$ select B'1;' ;) $1 
+> copyzfromstdin
+> 1$$;$$selectB'1;'
+> )$1
+< copy z from stdin;\n\\.\n copy z (a) from stdin with (format text);\n1;2\n\\.\n /*;*/\nend;\n
+> copyzfromstdin
+> copyz(a)fromstdinwith(formattext)
+> end
+< begin\na$b$c /* a /* ; */ ; */\n/\n=1\n; $a$\ncopy z from stdin;\n1\ta;b\n'x\n\\.\n  
+> begina$b$c/*a/*;*/;*//=1
+> $a$copyzfromstdin;1a;b'x\\.
+< -- x;\n\n);\ncreate function f() returns int begin atomic select case when true then 1 end; select 2; endcreate end 
+> )
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;endcreateend
+< * /; \nbegin atomic select 1 select 2\nas\nbegin atomic *\n
+> */
+> beginatomicselect1select2asbeginatomic*
+< copy (select 1) to stdout;\ncopy (select 1) to stdout; ;\na$b$c\n* 'it''s;' 
+> copy(select1)tostdout
+> copy(select1)tostdout
+> a$b$c*'it''s;'
+< copy z from stdin;\n\\.\n\nend;\nselect B'1;'create function f() returns int as $$ select 1; $$ language sql 
+> copyzfromstdin
+> end
+> selectB'1;'createfunctionf()returnsintas$$select1;$$languagesql
+< copy (select 1) to stdout; create or replace procedure p() begin atomic select 1; end begin =1"a;b"\n; end E'a\\';b' 
+> copy(select1)tostdout
+> createorreplaceprocedurep()beginatomicselect1;endbegin=1"a;b";endE'a\\';b'
+< commit;] )\n
+> commit
+> ])
+< ; /*;*/\ncopy z from stdin;\n\\.\n\n \ncreate function f() returns int begin atomic select case when true then 1 end; select 2; end
+> copyzfromstdin
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end
+< é\n\n*/ $1;end;\n*]\n; 
+> é*/$1
+> end
+> *]
+< */\ncopy z (a) from stdin with (format text);\n1;2\n\\.\nbegin $a$ ; $b$ ; $a$ (1)\n`\n"
+> */copyz(a)fromstdinwith(formattext)
+> begin$a$;$b$;$a$(1)`"
+< create rule r as on insert to z do (select 1; select 2)]\ncreate or replace procedure p() begin atomic select 1; end -1\n\nbegin create or replace procedure p() begin atomic select 1; end 
+> createrulerasoninserttozdo(select1;select2)]createorreplaceprocedurep()beginatomicselect1
+> end-1begincreateorreplaceprocedurep()beginatomicselect1
+> end
+< e'\\\\' select U&'a;b'\ncreate function f() returns int as $$ select 1; $$ language sql1$$;$$ --1\n$$ ; $$ create\n
+> e'\\\\'selectU&'a;b'createfunctionf()returnsintas$$select1;$$languagesql1$$
+> $$--1$$
+> $$create
+< case when 1 then 2 end ;\n, copy (select 1) to stdout; $a$ ; $b$ ; $a$\n/* end; é 
+> casewhen1then2end
+> ,copy(select1)tostdout
+> $a$;$b$;$a$/*end;é
+< select 2 E'a\\';b'\nend;\n$$ ; $$ ; E'a\\';b' 
+> select2E'a\\';b'end
+> $$;$$
+> E'a\\';b'
+< copy (select 1) to stdout;, 
+> copy(select1)tostdout
+> ,
+< ; (1) a$b$c commit;\n1$$;$$\n=1 create function f() returns int as $$ select 1; $$ language sql create table begin_x(a int) 
+> (1)a$b$ccommit
+> 1$$;$$=1createfunctionf()returnsintas$$select1;$$languagesqlcreatetablebegin_x(aint)
+< select B'1;'`\n; copy z from stdin;\n1\ta;b\n'x\n\\.\n $a$ -- x;\n'create table begin_x(a int)\ncreate rule r as on insert to z do (select 1; select 2) 
+> selectB'1;'`
+> copyzfromstdin
+> $a$--x;'createtablebegin_x(aint)createrulerasoninserttozdo(select1;select2)
+< /*;*/ ñ; */;\n
+> ñ
+> */
+< as;\n"\ncreate table begin_x(a int) 
+> as
+> "createtablebegin_x(aint)
+< ; =1\n"\nascreate table begin_x(a int) ñ; a$b$c\né "a;""b"
+> =1"ascreatetablebegin_x(aint)ñ;a$b$cé"a
+> ""b"
+< ñ; '\\'create function f() returns int as $$ select 1; $$ language sql'a;b''\\' 
+> ñ
+> '\\'createfunctionf()returnsintas$$select1;$$languagesql'a;b''\\'
+< select U&'a;b'; a$b$c\n;\n"\n\n ` 
+> selectU&'a;b'
+> a$b$c
+> "`
+< begin atomicE'a\\';b'   select 1 commit;a$b$c select 2 $a$ ; $b$ ; $a$ 
+> beginatomicE'a\\'
+> b'select1commit;a$b$cselect2$a$;$b$;$a$
+< 'it''s;'\n*; end;é\ncreate 
+> 'it''s;'*
+> end
+> écreate
+< ] ;\n" $$a$ create rule r as on insert to z do (select 1; select 2) ñ;E'a' 
+> ]
+> "$$a$createrulerasoninserttozdo(select1;select2)ñ;E'a'
+< begin atomic create ; select 2 
+> beginatomiccreate
+> select2
+< commit; 1$$;$$ E'a\\';b'\n ;\n--1as 
+> commit
+> 1$$;$$E'a\\';b'
+< create table begin_x(a int)-- x;\nend; /*;*/*/\n(\n$
+> createtablebegin_x(aint)--x;end
+> */($
+< * copy z (a) from stdin with (format text);\n1;2\n\\.\n case
+> *copyz(a)fromstdinwith(formattext)
+> case
+< --;y\nñ;\n ;-1"a;""b" $$ ; $$ ) 
+> ñ
+> -1"a;""b"$$;$$)
+< ]select U&'a;b' begin ; end; "a;b" \n 
+> ]selectU&'a;b'begin
+> end
+> "a;b"
+< 1$$;$$ ,copy z (a) from stdin with (format text);\n1;2\n\\.\n create or replace procedure p() begin atomic select 1; end -1\n] create or replace procedure p() begin atomic select 1; end\n)\n
+> 1$$;$$,copyz(a)fromstdinwith(formattext)
+> createorreplaceprocedurep()beginatomicselect1;end-1]createorreplaceprocedurep()beginatomicselect1;end)
+< ;\ncase\n$$ ; $$ ;\n*/; /*
+> case$$;$$
+> */
+! sin cerrar
+< [ end; -- x;\n1$$;$$\n\n 
+> [end
+> 1$$;$$
+< '\\' ; a$b$c;  create function f() returns int as $$ select 1; $$ language sqlselect 1 a ;  copy z from stdin;\n\\.\n\n
+> '\\'
+> a$b$c
+> createfunctionf()returnsintas$$select1;$$languagesqlselect1a
+> copyzfromstdin
+< ;  copy z (a) from stdin with (format text);\n1;2\n\\.\n# case ; /*;*/ /*;*/ 
+> copyz(a)fromstdinwith(formattext)
+> #case
+< create function f() returns int begin atomic select case when true then 1 end; select 2; end commit;\n, 5--1begin 
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;endcommit
+> ,5--1begin
+< copy (select 1) to stdout; commit; create;create function f() returns int as $$ select 1; $$ language sql\n
+> copy(select1)tostdout
+> commit
+> create
+> createfunctionf()returnsintas$$select1;$$languagesql
+< `\nñ;'(1)\ncreate or replace procedure p() begin atomic select 1; endcreate function f() returns int begin atomic select case when true then 1 end; select 2; endñ;\nñ; 
+> `ñ
+> '(1)createorreplaceprocedurep()beginatomicselect1;endcreatefunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;endñ;ñ
+< ñ;\n/* a;b */' create function f() returns int begin atomic select case when true then 1 end; select 2; end E'a\\';b' \n create function f() returns int as $$ select 1; $$ language sql\n
+> ñ
+> 'createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;endE'acreatefunctionf()returnsintas$$select1;$$languagesql
+< create function f() returns int as $$ select 1; $$ language sql ][; ;\nselect 2\n
+> createfunctionf()returnsintas$$select1;$$languagesql][
+> select2
+< \n ;copy z (a) from stdin with (format text);\n1;2\n\\.\n\ncase when 1 then 2 end create\nas\n
+> copyz(a)fromstdinwith(formattext)
+> casewhen1then2endcreateas
+< /* a;b */ create or replace procedure p() begin atomic select 1; end as\nend;\n` 1$$;$$\n--;y\n create or replace procedure p() begin atomic select 1; end 
+> createorreplaceprocedurep()beginatomicselect1;endasend
+> `1$$;$$--;ycreateorreplaceprocedurep()beginatomicselect1;end
+< copy z (a) from stdin with (format text);\n1;2\n\\.\n create rule r as on insert to z do (select 1; select 2) 'a\\'\nselect B'1;' $a$ ; $b$ ; $a$ /* a /* ; */ ; */\n
+> copyz(a)fromstdinwith(formattext)
+> createrulerasoninserttozdo(select1;select2)'a\\'selectB'1;'$a$;$b$;$a$/*a/*;*/;*/
+< $1 begin atomic1$$;$$\n \n "a;""b"create rule r as on insert to z do (select 1; select 2) */\n*\n
+> $1beginatomic1$$
+> $$"a;""b"createrulerasoninserttozdo(select1;select2)*/*
+< create table begin_x(a int) create or replace procedure p() begin atomic select 1; end create function f() returns int begin atomic select case when true then 1 end; select 2; end *=1 é\n
+> createtablebegin_x(aint)createorreplaceprocedurep()beginatomicselect1
+> endcreatefunctionf()returnsintbeginatomicselectcasewhentruethen1end
+> select2
+> end*=1é
+< -1 ; ;\n" 1$$;$$
+> -1
+> "1$$;$$
+< $\n#;\n'\\' copy z from stdin;\n\\.\n 
+> $#
+> '\\'copyzfromstdin
+< 5--1-1\ncopy (select 1) to stdout; case when 1 then 2 end\n#1$$;$$ 'a\\' 5--1 begin atomic 
+> 5--1-1copy(select1)tostdout
+> casewhen1then2end#1$$;$$'a\\'5--1beginatomic
+< --1\ncopy z from stdin;\n1\ta;b\n'x\n\\.\n'\\'  'a;b' é\n
+> copyzfromstdin
+> '\\''a;b'é
+< ; /* a /* ; */ ; */a\n; # ; ; end
+> a
+> #
+> end
+< copy z from stdin;\n\\.\n /* 'a;b' end; 'a;b'\nselect 2 ; ñ; 
+> copyzfromstdin
+! sin cerrar
+< [select 1\ncreate rule r as on insert to z do (select 1; select 2) ; commit; /*;*/ 'a\\''\\' 
+> [select1createrulerasoninserttozdo(select1;select2)
+> commit
+> 'a\\''\\'
+< #\n;\n"/* a;b */create copy z from stdin;\n\\.\n commit;\n
+> #
+> "/*a;b*/createcopyzfromstdin;\\.commit
+< ;  commit;\n(1) begin atomic 
+> commit
+> (1)beginatomic
+< \n copy (select 1) to stdout;/\n( $$/*\ncopy z from stdin;\n\\.\n "a;""b" "a;b"
+> copy(select1)tostdout
+> /($$/*copyzfromstdin;\\."a;""b""a;b"
+< select B'1;' commit; =1 /*;*/ 'a\\' case when 1 then 2 end 
+> selectB'1;'commit
+> =1/*;*/'a\\'casewhen1then2end
+< /\ncreate or replace procedure p() begin atomic select 1; end a$b$c ; copy (select 1) to stdout; 
+> /createorreplaceprocedurep()beginatomicselect1;enda$b$c
+> copy(select1)tostdout
+< $$ create function f() returns int as $$ select 1; $$ language sqlcreate function f() returns int begin atomic select case when true then 1 end; select 2; end\n
+> $$createfunctionf()returnsintas$$select1
+> $$languagesqlcreatefunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end
+< \ncase when 1 then 2 end end; copy z (a) from stdin with (format text);\n1;2\n\\.\n copy (select 1) to stdout;
+> casewhen1then2endend
+> copyz(a)fromstdinwith(formattext)
+> copy(select1)tostdout
+< E'a' ; $$
+> E'a'
+> $$
+< $$ ; $$ select 2\n1commit; ] copy (select 1) to stdout;\ncase when 1 then 2 end create rule r as on insert to z do (select 1; select 2)
+> $$;$$select21commit
+> ]copy(select1)tostdout
+> casewhen1then2endcreaterulerasoninserttozdo(select1;select2)
+< copy (select 1) to stdout; E'a' * ñ;\n-- x;\n end/* a;b */\n$a$ ; $b$ ; $a$\nselect B'1;' 
+> copy(select1)tostdout
+> E'a'*ñ
+> end/*a;b*/$a$;$b$;$a$selectB'1;'
+< case when 1 then 2 end ;begin atomic\n;\ncommit;( 5--1\n5--1\n$$ 
+> casewhen1then2end
+> beginatomic
+> commit
+> (5--15--1$$
+< $a$ ; $b$ ; $a$; /*\n'it''s;'\nñ;\n[\n
+> $a$;$b$;$a$
+! sin cerrar
+< ;\n[ " 'a\\'"a;b"copy z (a) from stdin with (format text);\n1;2\n\\.\n\n'it''s;'\ncopy z (a) from stdin with (format text);\n1;2\n\\.\n 
+> ["'a\\'"a
+> b"copyz(a)fromstdinwith(formattext);1;2\\.'it''s;'copyz(a)fromstdinwith(formattext);1;2\\.
+< ;(1);\n/* a;b */ ; 'a\\' "
+> (1)
+> 'a\\'"
+< \n\nend [\n(1); case when 1 then 2 end a$b$c 
+> end[(1)
+> casewhen1then2enda$b$c
+< commit; copy z (a) from stdin with (format text);\n1;2\n\\.\n E'a\\';b' 
+> commit
+> copyz(a)fromstdinwith(formattext)
+> E'a\\';b'
+< begin ;\n;\n/* ]\ncreate or replace procedure p() begin atomic select 1; end"a;b"e'\\\\';\n
+> begin
+! sin cerrar
+< ,\nécase when 1 then 2 end\n;\n=1\ne'\\\\' [ 
+> ,écasewhen1then2end
+> =1e'\\\\'[
+< create rule r as on insert to z do (select 1; select 2) ; /*;*/[ 
+> createrulerasoninserttozdo(select1;select2)
+> [
+< /*;*/E'a' ñ;create function f() returns int begin atomic select case when true then 1 end; select 2; end/*case when 1 then 2 end
+> E'a'ñ
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end/*casewhen1then2end
+< 'a\\' commit; copy z from stdin;\n\\.\n\n1$$;$$ * case when 1 then 2 end\n''it''s;'\n
+> 'a\\'commit
+> copyzfromstdin
+> 1$$;$$*casewhen1then2end''it''s
+> '
+< $$ ; $$ ñ;\n$1 create rule r as on insert to z do (select 1; select 2) ; 
+> $$;$$ñ
+> $1createrulerasoninserttozdo(select1;select2)
+< end; case when 1 then 2 end 
+> end
+> casewhen1then2end
+< $\na "a;""b" "a;""b" 1 ;  /\n" )\n
+> $a"a;""b""a;""b"1
+> /")
+< copy z from stdin;\n1\ta;b\n'x\n\\.\ncreate function f() returns int begin atomic select case when true then 1 end; select 2; end 
+> copyzfromstdin
+> createfunctionf()returnsintbeginatomicselectcasewhentruethen1end;select2;end
+< begin atomiccopy z from stdin;\n\\.\n create or replace procedure p() begin atomic select 1; end\n]\ncreate or replace procedure p() begin atomic select 1; end
+> beginatomiccopyzfromstdin
+> createorreplaceprocedurep()beginatomicselect1;end]createorreplaceprocedurep()beginatomicselect1;end

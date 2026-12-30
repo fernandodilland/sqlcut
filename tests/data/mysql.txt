@@ -1,0 +1,996 @@
+< \n-- f\n a#b\n\ndelimiter go\n;case when 1 then 2 end begin not atomic select 1; end/*!50003 a;b */ "a\\";b" 
+> a#bdelimitergo
+> casewhen1then2endbeginnotatomicselect1
+> end/*!50003a
+> b*/"a\\";b"
+< -1 \ndelimiter //\n;\n'\n;;/ -1 'it''s;'category
+> -1delimiter//
+> ';;/-1'it''s
+> 'category
+< \n # c;\n'a;b'é ;\n`a;``b`\n--\t;\n
+> 'a;b'é
+> `a;``b`--;
+< ,select 2/*!50003 a;b */\n
+> ,select2/*!50003a
+> b*/
+< -- x;\n\n--\t;\n select 1 create procedure p() begin select 1; end 'a;b' end\n\n#e\n
+> select1createprocedurep()beginselect1
+> end'a;b'end#e
+< create procedure p() begin select 1; end\n\\G # c;\n 
+> createprocedurep()beginselect1
+> end
+< begin\n/*!--\t;\n\n"a;b" 5--1\n/\nbegin not atomic select 1; end\n/* 
+> begin/*!--;"a;b"5--1/beginnotatomicselect1
+> end/*
+< "a;b"begin not atomic select 1; end/*!$ (1)
+> "a;b"beginnotatomicselect1
+> end/*!$(1)
+< 5--1 -- \n begin\nbegin # c;\n \\g ñ; (1)\n
+> 5--1--beginbegin#c;
+> ñ
+> (1)
+< select 1\n;; /*!50003 a;b */ ñ;
+> select1
+> /*!50003a
+> b*/ñ
+< go go \nDELIMITER ;;\n $\n\n-- f\n */ $$ \\G\nbegin\n
+> gogoDELIMITER
+> $--f*/$$
+> begin
+< -- x;\n\n#e\n\n'it''s;'\nDELIMITER ;;\n\n$$/*+ h; */1//\n--\n\n
+> 'it''s;'DELIMITER
+> $$/*+h;*/1//--
+< [ ;\n\n"a;b"\n( endñ; ) \n
+> [
+> "a;b"(endñ
+> )
+< /*!50003 a;b */\n #d;\n\n
+> /*!50003a
+> b*/#d;
+< \ndelimiter ;\n '\\\\' begin not atomic select 1; end select 2begin --\n\nas 
+> '\\\\'beginnotatomicselect1
+> endselect2begin--as
+< category"a\\";b";;# c;\n # c;\n\n1\n$$'it\\'s;'\n--\t;\n 
+> category"a\\";b"
+> 1$$'it\\'s;'--;
+< ( \n#e\n;\n/*!40101 set @a=1 */ñ;create /* a;b */ "a\\";b" 
+> (#e
+> /*!40101set@a=1*/ñ
+> create/*a;b*/"a\\";b"
+< /*!40101 set @a=1 */ \\g\nas /* 5--1\n-- x;\n \ndelimiter $$\n 
+> /*!40101set@a=1*/
+> as/*5--1--x;delimiter$$
+< 'it''s;'\n $$ ;) `a;b`\n/*! 
+> 'it''s;'$$
+> )`a;b`/*!
+< [ \ndelimiter //\n ;'a\\ 
+> [delimiter//
+> 'a\\
+< */; é*/\n# ( create as
+> */
+> é*/#(createas
+< 'it''s;' #d;\n\ncase when 1 then 2 end # c;\n create procedure p() begin select 1; end a
+> 'it''s;'#d;casewhen1then2end#c;createprocedurep()beginselect1
+> enda
+< 'it''s;' select 2--\t;\n\n( )\n1 ñ;\n'it\\'s;' '
+> 'it''s;'select2--;()1ñ
+> 'it\\'s;''
+< $*/ a/*!40101 set @a=1 */\\g\n"a;b" \n end 
+> $*/a/*!40101set@a=1*/
+> "a;b"end
+< create procedure p() begin select 1; end begin not atomic select 1; end\nbegin not atomic select 1; end "a\\";b" 
+> createprocedurep()beginselect1
+> endbeginnotatomicselect1
+> endbeginnotatomicselect1
+> end"a\\";b"
+< =1\n; (1)\n\ndelimiter go\n ; select 2\n`a;b`\n,\n
+> =1
+> (1)delimitergo
+> select2`a;b`,
+< \n-- f\n/*!\n; 'a;b' --\t;\n 
+> /*!
+> 'a;b'--;
+< */ #d;\n/ begin\n-- x;\n $ category\n`\n`a;``b`
+> */#d;/begin--x;$category``a
+> ``b`
+< case when 1 then 2 end\n"a;b"\ncreate procedure p() begin select 1; end
+> casewhen1then2end"a;b"createprocedurep()beginselect1
+> end
+< --\n[\n\ndelimiter ;\n ñ; # c;\n\n`\na#b\n
+> [delimiter
+> ñ#c;
+> `a#b
+< \n / ;; create \\G 
+> /
+> create
+< $$go 1 begin not atomic select 1; end /* a;b */" 5--1 1 begin not atomic select 1; end
+> $$go1beginnotatomicselect1
+> end/*a;b*/"5--11beginnotatomicselect1;end
+< /*;*/ , ;(\n\ndelimiter //\n/*M!100000 b */ --\n\n"\n/*!50003 a;b */\n
+> ,
+> (delimiter///*M!100000b*/--"/*!50003a;b*/
+< create procedure p() begin select 1; end,'a\\ \ndelimiter $$\n\n;\n
+> createprocedurep()beginselect1
+> end,'a\\delimiter$$;
+< $ \ndelimiter //\n /*M!100000 b */ begin ; $$ 
+> $delimiter///*M!100000b*/begin
+> $$
+< category1 case when 1 then 2 end a ;;end "a;b"\n
+> category1casewhen1then2enda
+> end"a;b"
+< select 1\n; ; #\n"a;b" \ndelimiter $$\n begin not atomic select 1; end 
+> select1
+> "a;b"delimiter$$beginnotatomicselect1
+> end
+< / *\n$$ \\g\n*begin\\G\nend ; 
+> /*$$
+> *begin
+> end
+< '\\\\'\n*;a a#b\n ; 'it\\'s;'$$ 
+> '\\\\'*
+> aa#b
+> 'it\\'s;'$$
+<   `a;``b` , \ndelimiter //\n\n; --\n\nas "a;""b" 
+> `a;``b`,delimiter//
+> as"a;""b"
+< begin not atomic select 1; end (\n\nDELIMITER ;;\nselect 1 --\n  \ngo /*M!100000 b */\n
+> beginnotatomicselect1
+> end(DELIMITER
+> select1--go/*M!100000b*/
+< "a;""b" -- \n[ /*!50003 a;b */\n
+> "a;""b"--[/*!50003a
+> b*/
+< `a;``b`\n; --\t;\n , 
+> `a;``b`--;
+> ,
+< begin not atomic select 1; end "a;b" $\n'it\\'s;'\n$$ \nDELIMITER ;;\n $$\n`a;``b` ñ; 
+> beginnotatomicselect1
+> end"a;b"$'it\\'s;'$$DELIMITER
+> $$`a;``b`ñ
+< 'it\\'s;' /*! ;; 'a;b'\n/* a;b */ ;\n
+> 'it\\'s;'/*!
+> 'a;b'/*a;b*/
+< /*!50003 a;b */\n`a;``b`\n
+> /*!50003a
+> b*/`a;``b`
+< ; /\n\ndelimiter $$\n\n/ `a;b` end ñ; category\n
+> /delimiter$$/`a;b`endñ
+> category
+< -1 select 2\n\\g '\\' --\t;\n 
+> -1select2
+> '\\'--;
+< begin ;; go; select 1 ;end /*! 
+> begin
+> go
+> select1
+> end/*!
+< 'it''s;' ;\nselect 2 ; select 2 ,\n
+> 'it''s;'
+> select2
+> select2,
+< ' 'a\\ $ ; begin not atomic select 1; end* é é/*;*/ 
+> ''a\\$
+> beginnotatomicselect1
+> end*éé/*;*/
+< begin not atomic select 1; end\ndelimiter ;\n\ndelimiter go\n\n'a\\ create procedure p() begin select 1; endbegin not atomic select 1; end# 
+> beginnotatomicselect1
+> enddelimiter
+> 'a\\createprocedurep()beginselect1;endbeginnotatomicselect1;end#
+< /*!50003 a;b */ / case when 1 then 2 end\n;;\n; /*+ h; */-1 (\n 
+> /*!50003a
+> b*//casewhen1then2end
+> -1(
+< ;ñ; begin\n`a;``b`[ ' ñ; /*;*/ 
+> ñ
+> begin`a;``b`['ñ;/*;*/
+< create procedure p() begin select 1; end # c;\n\n' 
+> createprocedurep()beginselect1
+> end#c;'
+< create procedure p() begin select 1; end$$
+> createprocedurep()beginselect1
+> end$$
+< ñ;as`a;b`create procedure p() begin select 1; end 'a;b' /*M!100000 b */as /*!50003 a;b */ 
+> ñ
+> as`a;b`createprocedurep()beginselect1
+> end'a;b'/*M!100000b*/as/*!50003a
+> b*/
+< \n#e\n=1#d;\n\n-1;/*!50003 a;b */\né \ndelimiter //\n 
+> =1#d;-1
+> /*!50003a
+> b*/édelimiter//
+< /*M!100000 b */'\\\\'\n; `a;b` 'it''s;'
+> /*M!100000b*/'\\\\'
+> `a;b`'it''s;'
+< create ,\n/*!50003 a;b */é\n1
+> create,/*!50003a
+> b*/é1
+< ñ; category#d;\n '\\' =1 ;\n/*!\ncreate\n
+> ñ
+> category#d;'\\'=1;/*!create
+< -1\nselect 2 --\nselect 1 , begin not atomic select 1; end */ \n#e\n
+> -1select2--select1,beginnotatomicselect1
+> end*/#e
+< end\n/* a;b */ ;é create procedure p() begin select 1; end 'it\\'s;' 
+> end/*a;b*/
+> écreateprocedurep()beginselect1
+> end'it\\'s;'
+< ;\n;\na#b\n;; [
+> a#b
+> [
+< \ndelimiter go\n\n# c;\n\n/* a;b */ end$ "a;b" category 
+> end$"a;b"cate
+> ry
+< create procedure p() begin select 1; end $'it\\'s;' $$ /*!\n`a;b` é category -1
+> createprocedurep()beginselect1
+> end$'it\\'s;'$$/*!`a;b`écategory-1
+< -- x;\n*/\ncase when 1 then 2 end $ (; 'it''s;'\n\\G 
+> */casewhen1then2end$(
+> 'it''s;'
+< $$'\\\\'   \n-- f\n\nbegin--\t;\n /*+ h; */ ;\n'it''s;'
+> $$'\\\\'--fbegin--;/*+h;*/
+> 'it''s;'
+< ; \n'a;b'\ncreate procedure p() begin select 1; end 1\nDELIMITER ;;\n "a;b"-- x;\n */--\t;\n
+> 'a;b'createprocedurep()beginselect1
+> end1DELIMITER
+> "a;b"--x;*/--;
+< create\n5--1\na ;  /\n/*! ` 5--1 begin not atomic select 1; end 
+> create5--1a
+> //*!`5--1beginnotatomicselect1;end
+< ; \ndelimiter ;\n ñ;,
+> ñ
+> ,
+< create;\n(1)\n-1 ñ;\n"
+> create
+> (1)-1ñ
+> "
+< select 2\ndelimiter //\n`a;``b`'it\\'s;' (ñ; \ndelimiter //\n $$ 
+> select2delimiter//`a;``b`'it\\'s;'(ñ
+> $$
+< ; )a\né'it''s;' 'it\\'s;'\n\n-- f\n/*!50003 a;b */end 
+> )aé'it''s;''it\\'s;'--f/*!50003a
+> b*/end
+< `a;b`\n/ 1 (\n'it\\'s;'\n/ /*+ h; */ a#b\n /*!50003 a;b */ 
+> `a;b`/1('it\\'s;'//*+h;*/a#b/*!50003a
+> b*/
+< \n\ncreate;\n/*! /* \ndelimiter $$\n begin 'a\\ /*;*/ 
+> create
+> /*!/*delimiter$$begin'a\\/*;*/
+< a#b\n; \n$$\n'\\' 
+> a#b
+> $$'\\'
+< //\né\n5--1\n;'it\\'s;'\n/*M!100000 b */\ngo create procedure p() begin select 1; end\nselect 2
+> //é5--1
+> 'it\\'s;'/*M!100000b*/gocreateprocedurep()beginselect1
+> endselect2
+< *//*!40101 set @a=1 */\n;;\n`a;``b`\n; /* \n#e\n\n
+> *//*!40101set@a=1*/
+> `a;``b`
+! sin cerrar
+< =1\n*/ '\\\\'\ndelimiter //\né\n; as\n
+> =1*/'\\\\'delimiter//é
+> as
+< `a;b`\n-- \n $ ñ; 'it''s;';case when 1 then 2 end 'a;b'\n;
+> `a;b`--$ñ
+> 'it''s;'
+> casewhen1then2end'a;b'
+< category \n#e\n =1 \n#e\n ;  "a\\";b"\na create procedure p() begin select 1; end 
+> category#e=1#e
+> "a\\";b"acreateprocedurep()beginselect1
+> end
+< create é =1\nas-1\n;$$\n 
+> createé=1as-1
+> $$
+< create procedure p() begin select 1; end 
+> createprocedurep()beginselect1
+> end
+< begin not atomic select 1; end\n;--\t;\n\n-- f\n ;; "a;""b" #/*!50003 a;b */ 
+> beginnotatomicselect1
+> end--;
+> "a;""b"#/*!50003a;b*/
+< *'a;b' $\ncreate procedure p() begin select 1; end '\\' 
+> *'a;b'$createprocedurep()beginselect1
+> end'\\'
+< $$\n\ndelimiter $$\n --\n\nas /*!50003 a;b */\n
+> $$delimiter$$--as/*!50003a
+> b*/
+< \\G "/* #d;\n"a;""b"\n" `a;b`\n`a;b`\n \n
+> "/*#d;"a
+> ""b""`a;b``a;b`
+< ;; \\g ;, $$\n\ndelimiter ;\n "a;b" \nDELIMITER ;;\n ;
+> ,$$delimiter
+> "a;b"DELIMITER
+< ñ;\ndelimiter //\n 'a\\ 
+> ñ
+> 'a\\
+< -- x;\n\nbegin\nDELIMITER ;;\n ; //\n--\n `a;``b`# c;\n
+> beginDELIMITER
+> //--`a;``b`#c;
+< $\n-- f\ncase when 1 then 2 end select 2\ncreate procedure p() begin select 1; end\n/* /*;*/ # c;\n 
+> $--fcasewhen1then2endselect2createprocedurep()beginselect1
+> end/*/*;*/#c;
+< \\g ñ; \n#e\n\ncase when 1 then 2 end 'a\\* as 
+> ñ
+> casewhen1then2end'a\\*as
+< --\t;\n $$\n5--1 /*!50003 a;b */ begin \n-- f\n "a;b"\n--\n 
+> $$5--1/*!50003a
+> b*/begin--f"a;b"--
+< case when 1 then 2 end ; \n(1)\n/ ;;\n`a;b`;/*M!100000 b */ 
+> casewhen1then2end
+> (1)/
+> `a;b`
+> /*M!100000b*/
+< ]   /* a;b */ `a;b`\n;; ; "\n"\n/*!50003 a;b */ 
+> ]/*a;b*/`a;b`
+> ""/*!50003a
+> b*/
+< /*! \ndelimiter ;\n ; as \n 
+> /*!delimiter
+> as
+< #d;\n\ncreate/* a;b */-- \n; \n; \n\n (\n
+> create/*a;b*/--
+> (
+< (1); é 
+> (1)
+> é
+< end"` 'it\\'s;'\n`\n-- \n "a;""b" 
+> end"`'it\\'s;'`--"a
+> ""b"
+< begin not atomic select 1; end , --\t;\n 
+> beginnotatomicselect1
+> end,--;
+< /* a;b */ create\ncreate ;  # c;\n/\n
+> createcreate#c;
+> /
+< categorya create procedure p() begin select 1; end\n-- x;\n \ndelimiter go\n// 
+> categoryacreateprocedurep()beginselect1
+> end--x;delimitergo//
+< begin not atomic select 1; end\n$$ "a;b"\n"a\\";b" * as/*;*/   
+> beginnotatomicselect1
+> end$$"a;b""a\\";b"*as/*;*/
+< "a\\";b" /*!50003 a;b */ 
+> "a\\";b"/*!50003a
+> b*/
+< ] create procedure p() begin select 1; end 
+> ]createprocedurep()beginselect1
+> end
+< /*!40101 set @a=1 *//*!50003 a;b */ /*!40101 set @a=1 */ category ; \ndelimiter go\n\ncategory 
+> /*!40101set@a=1*//*!50003a
+> b*//*!40101set@a=1*/category
+> cate
+> ry
+< =1 'it''s;'$$ `a;b`$ ;\n[ 
+> =1'it''s;'$$`a;b`$
+> [
+<   "a;""b"\n/*+ h; */  \n\n ; begin not atomic select 1; end \ndelimiter go\n
+> "a;""b"/*+h;*/
+> beginnotatomicselect1
+> enddelimitergo
+< ; ñ;--\t;\n; " --\t;\n\n;\n;\n
+> ñ--;
+> "--;;;
+< -- x;\n 'it''s;'\nbegin not atomic select 1; end
+> 'it''s;'beginnotatomicselect1
+> end
+< //\n-- f\nbegin not atomic select 1; end\n/*;*/\nselect 1 category (\n-- x;\n 
+> //--fbeginnotatomicselect1
+> end/*;*/select1category(--x;
+< 1\\g\n/*!50003 a;b */'a\\ '\\'end 
+> 1
+> /*!50003a
+> b*/'a\\'\\'end
+< $/*;*/ñ;5--1,
+> $/*;*/ñ
+> 5--1,
+< /*+ h; */\\g\nbegin '\\\\' ;`a;``b`\n/*!50003 a;b */ ; \n"a\\";b"
+> begin'\\\\'
+> `a;``b`/*!50003a
+> b*/
+> "a\\";b"
+< create procedure p() begin select 1; end 'a;b' $ create[];;
+> createprocedurep()beginselect1
+> end'a;b'$create[]
+< \n#e\n\n;\n/*!40101 set @a=1 */begin not atomic select 1; end \n-- f\n asselect 1 a#b\n\n
+> /*!40101set@a=1*/beginnotatomicselect1
+> end--fasselect1a#b
+< create procedure p() begin select 1; end "a;b" /*!50003 a;b */\nselect 2 ]category\n$$ ;
+> createprocedurep()beginselect1
+> end"a;b"/*!50003a
+> b*/select2]category$$
+< \n-- f\n // ;\n] begin not atomic select 1; end $\n; /*;*/ \n 
+> //
+> ]beginnotatomicselect1
+> end$
+< begin not atomic select 1; end/*!
+> beginnotatomicselect1
+> end/*!
+< create procedure p() begin select 1; end\n;\n
+> createprocedurep()beginselect1
+> end
+< 'it''s;' begin not atomic select 1; end \\g 
+> 'it''s;'beginnotatomicselect1
+> end
+< (\n/*+ h; */)\nend\né ] ;\n/*!40101 set @a=1 */\n
+> (/*+h;*/)endé]
+> /*!40101set@a=1*/
+< /*!40101 set @a=1 */\n;category\n(\n; /* a;b */'it\\'s;'
+> /*!40101set@a=1*/
+> category(
+> 'it\\'s;'
+< \n-- f\n'a;b' ]\n\n create procedure p() begin select 1; end
+> 'a;b']createprocedurep()beginselect1
+> end
+< 'it''s;'-- \n select 2 \\G , \n-- f\n \ndelimiter go\n 
+> 'it''s;'--select2
+> ,--fdelimitergo
+< /*!50003 a;b */ case when 1 then 2 end select 1 
+> /*!50003a
+> b*/casewhen1then2endselect1
+< a-1 begincase when 1 then 2 enda \\g\n/*M!100000 b */ /*\n
+> a-1begincasewhen1then2enda
+> /*M!100000b*//*
+< 1\n\ndelimiter ;\n */ 'it''s;' a 1 /*'a\\
+> 1delimiter
+> */'it''s;'a1/*'a\\
+< begin\n;\n) `a;b`\n"\n-- f\n\n;;category\n# 
+> begin
+> )`a;b`"--f;;category#
+< "a\\";b" 'it\\'s;' begin not atomic select 1; end /*!50003 a;b */\n
+> "a\\";b"'it\\'s;'beginnotatomicselect1
+> end/*!50003a
+> b*/
+< / `a;``b`\n#d;\n\n'it\\'s;' \nDELIMITER ;;\n\ngo ;    
+> /`a;``b`#d;'it\\'s;'DELIMITER
+> go
+< /*M!100000 b */\n\n-- f\n create procedure p() begin select 1; end"a;b" /*M!100000 b */ as\n
+> /*M!100000b*/--fcreateprocedurep()beginselect1
+> end"a;b"/*M!100000b*/as
+< #d;\n-1create procedure p() begin select 1; end "a;b" 5--1\n/*!40101 set @a=1 */ \ndelimiter ;\n /\n
+> -1createprocedurep()beginselect1
+> end"a;b"5--1/*!40101set@a=1*/delimiter
+> /
+< *\ndelimiter //\n\n*-- \n --\n ; #d;\n create
+> *delimiter//*----#d;
+> create
+< */ /*!40101 set @a=1 */ -- \n, begin not atomic select 1; end\n$$\n\nDELIMITER ;;\n ;;
+> *//*!40101set@a=1*/--,beginnotatomicselect1
+> end$$DELIMITER
+< /*+ h; */ */\nbegin not atomic select 1; end\n; ; #d;\n /*;*/(1) 
+> */beginnotatomicselect1
+> end
+> (1)
+< select 2\n1;;\n;\n-1\ndelimiter $$\n 
+> select21
+> -1delimiter$$
+< /*!50003 a;b */ begin;; \\g; , ;;\n
+> /*!50003a
+> b*/begin
+> ,
+< 'a;b' ; ] \ndelimiter $$\n`a;``b` 
+> 'a;b'
+> ]delimiter$$`a;``b`
+< /*!50003 a;b */create\n;  case when 1 then 2 end
+> /*!50003a
+> b*/create
+> casewhen1then2end
+< ;\n\n#e\n\nbegin not atomic select 1; end\n/*!\n$$; * as\n$
+> beginnotatomicselect1
+> end/*!$$
+> *as$
+< 5--1 as \ndelimiter ;\n 'it''s;'\n'\\\\'
+> 5--1asdelimiter
+> 'it''s;''\\\\'
+< 'it''s;' 'it\\'s;'# c;\n \n#e\n;; a''\\\\' \ndelimiter //\n 
+> 'it''s;''it\\'s;'#c;#e
+> a''\\\\'delimiter//
+< ñ; "\n/*M!100000 b */\n5--1 /*!50003 a;b */ end 
+> ñ
+> "/*M!100000b*/5--1/*!50003a;b*/end
+< /*M!100000 b */go "a;""b"\n'\\\\'-- \n \\g `a;b`\n
+> /*M!100000b*/go"a;""b"'\\\\'--
+> `a;b`
+< begin not atomic select 1; end 
+> beginnotatomicselect1
+> end
+< ; ]-1'it\\'s;';,
+> ]-1'it\\'s;'
+> ,
+< categorycreate procedure p() begin select 1; end 
+> categorycreateprocedurep()beginselect1
+> end
+< ñ;\n[\n$$ 5--1\n  ; ( /* a;b */\n
+> ñ
+> [$$5--1
+> (/*a;b*/
+< [\n$$ begin not atomic select 1; end\n/*+ h; */ case when 1 then 2 end ; [\n
+> [$$beginnotatomicselect1
+> end/*+h;*/casewhen1then2end
+> [
+< a ;; begin not atomic select 1; end `a;``b` $ create \ndelimiter $$\n\n; 
+> a
+> beginnotatomicselect1
+> end`a;``b`$createdelimiter$$
+< ñ; a#b\n \n-- f\n ( [ #d;\n\nDELIMITER ;;\n 
+> ñ
+> a#b--f([#d;DELIMITER
+< /*!50003 a;b */\nas begin create procedure p() begin select 1; end\n\ndelimiter $$\n create\n$ 'it''s;'
+> /*!50003a
+> b*/asbegincreateprocedurep()beginselect1
+> enddelimiter$$create$'it''s;'
+< # c;\n /*! \nDELIMITER ;;\n\n\\G a 
+> /*!DELIMITER
+> a
+< /*+ h; */ begin not atomic select 1; endcase when 1 then 2 end -1\n\ndelimiter go\n \ndelimiter go\n case when 1 then 2 end ñ;5--1 
+> beginnotatomicselect1
+> endcasewhen1then2end-1delimitergodelimitergocasewhen1then2endñ
+> 5--1
+< */\ndelimiter //\n\ncreate\n;$$\ngo\n$$
+> */delimiter//create
+> $$go$$
+< " ;"a;""b"(\n#e\n (1) 
+> ";"a
+> ""b"(#e(1)
+< 5--1 /* a;b */; '\\\\' '\\''\\\\' 
+> 5--1/*a;b*/
+> '\\\\''\\''\\\\'
+< $$ ; /*! =1\n\n\ndelimiter //\n 
+> $$
+> /*!=1delimiter//
+< */  \n//\ndelimiter ;\n /*)\n'it''s;' 
+> *///delimiter
+! sin cerrar
+< create\\g "a\\";b"'\\\\'\n`a;b` 
+> create
+> "a\\";b"'\\\\'`a;b`
+< select 1 /*!50003 a;b */ create$ [\n 'it\\'s;' 
+> select1/*!50003a
+> b*/create$['it\\'s;'
+< case when 1 then 2 end--\t;\n ñ;-1 \n
+> casewhen1then2end--;ñ
+> -1
+< end a\n[\n\n ;  "a\\";b";/*M!100000 b */
+> enda[
+> "a\\";b"
+> /*M!100000b*/
+< 'it\\'s;' \ndelimiter go\n\n\ndelimiter //\n\n\\g ;;\n-- \n begin/*!50003 a;b */ 
+> 'it\\'s;'delimitergodelimiter//
+> begin/*!50003a
+> b*/
+< begin not atomic select 1; end\n'\\\\' a ;;\n
+> beginnotatomicselect1
+> end'\\\\'a
+< a#b\n\n-- f\n\n# c;\na ; -- \n'\\' `a;``b` 
+> a#b--f#c;a--
+> '\\'`a;``b`
+< ñ; ,) /*+ h; */\ncase when 1 then 2 end -- x;\n  
+> ñ
+> ,)/*+h;*/casewhen1then2end--x;
+< `a;``b` /* a;b */\nbegin not atomic select 1; end\n\n-- f\n\n; ( /*!\n
+> `a;``b`/*a;b*/beginnotatomicselect1
+> end--f
+> (/*!
+< '\\\\'\n;; , --\t;\n '\\\\' 
+> '\\\\'
+> ,--;'\\\\'
+< $ \n-- f\n/*!50003 a;b */ \\G 'a\\] --\t;\n ) 
+> $--f/*!50003a
+> b*/
+> 'a\\]--;)
+<  \n=1 */ \ndelimiter ;\n\nselect 1=1\n
+> =1*/delimiter
+> select1=1
+< /é\n/*! "a\\";b" \n-- f\n \nDELIMITER ;;\ncreate procedure p() begin select 1; end go
+> /é/*!"a\\";b"--fDELIMITER
+> createprocedurep()beginselect1
+> endgo
+< (1)\n\ndelimiter //\n\n\\G\n=1 -1\n*/\n*-- \n\n[
+> (1)delimiter//
+> =1-1*/*--[
+< ''\\''it\\'s;' category \ndelimiter ;\n[ "a;""b"]\n/*!40101 set @a=1 */\n
+> ''\\''it\\'s;'categorydelimiter
+> ["a;""b"]/*!40101set@a=1*/
+< begin not atomic select 1; end\n
+> beginnotatomicselect1
+> end
+< create procedure p() begin select 1; end go`a;b` ; \ndelimiter go\n =1\n#e\n )#
+> createprocedurep()beginselect1
+> endgo`a;b`
+> =1#e)#
+< \\g(1) `a;``b`;\nas \n /\n\ndelimiter ;\n\ndelimiter $$\n\n
+> (1)`a;``b`
+> as/delimiter
+< go #\n;\n"a;b"\n// a#b\n
+> go#
+> "a;b"//a#b
+< $ ; -1 ;; --\t;\n-- \n 
+> $
+> -1
+< \n ;\n\nselect 1 /*!50003 a;b */;\n
+> select1/*!50003a
+> b*/
+< \ndelimiter $$\n -1 5--1; \ndelimiter go\n $$ ] 'it\\'s;'
+> -15--1;delimitergo
+> ]'it\\'s;'
+< go]\ndelimiter ;\nend ] \n-- f\n \\G begin 
+> go]delimiter
+> end]--f
+> begin
+< $(\nend \ndelimiter ;\n\n/*!40101 set @a=1 */\n/*;*/\n(
+> $(enddelimiter
+> /*!40101set@a=1*//*;*/(
+< 'it''s;' ; ñ; -- \n\n1 */
+> 'it''s;'
+> ñ--
+> 1*/
+< ( ; ' 'a\\ select 2 
+> (
+> ''a\\select2
+< ; /*! begin not atomic select 1; end=1\n); 
+> /*!beginnotatomicselect1
+> end=1)
+<   * /*!50003 a;b */
+> */*!50003a
+> b*/
+< ;\n/*!50003 a;b */\na\n#e\nñ; *\n"\n*a
+> /*!50003a
+> b*/a#eñ
+> *"*a
+< ; go ; `a;b` ` #d;\n\n-- x;\n é\n
+> go
+> `a;b``#d;--x;é
+< ñ;\ncategory\na#b\n select 2 ( ; create procedure p() begin select 1; end `
+> ñ
+> categorya#bselect2(
+> createprocedurep()beginselect1
+> end`
+< / / \ndelimiter go\n/*!50003 a;b */ case when 1 then 2 end #d;\n \\G 
+> //delimitergo/*!50003a
+> b*/casewhen1then2end#d;
+< ; ñ;\ndelimiter go\n * goselect 2 begin not atomic select 1; end ;\n
+> ñ
+> *
+> select2beginnotatomicselect1;end;
+< ñ; "a;""b") `a;b`
+> ñ
+> "a;""b")`a;b`
+< ;\n"a\\";b" /*! ;;'a;b'\n)\n#\n;\ngo\n
+> "a\\";b"/*!
+> 'a;b')#
+< /*!40101 set @a=1 */\n"a;b" create procedure p() begin select 1; end // \n\n#e\n 'a;b'\n $$ 
+> /*!40101set@a=1*/"a;b"createprocedurep()beginselect1
+> end//#e'a;b'$$
+< //\n\\g ,
+> //
+> ,
+< #\n; `a;``b`begin not atomic select 1; end 
+> `a;``b`beginnotatomicselect1
+> end
+< '\\'begin not atomic select 1; end 'it\\'s;' a#b\n \n \n 
+> '\\'beginnotatomicselect1;end'it\\'s
+> 'a#b
+< "a;b" '\\' -1 'it\\'s;'*\ncreate procedure p() begin select 1; end\n
+> "a;b"'\\'-1'it\\'s
+> '*createprocedurep()beginselect1;end
+< case when 1 then 2 end\n\\g category\n
+> casewhen1then2end
+> category
+< ñ; **/ ñ; ; 'a\\ ;--\n\n/*;*/\n
+> ñ
+> **/ñ
+> 'a\\;--/*;*/
+< -- x;\n select 1 $\ncreate procedure p() begin select 1; end 
+> select1$createprocedurep()beginselect1
+> end
+< create 'a;b' create procedure p() begin select 1; end\ngo " `a;b`
+> create'a;b'createprocedurep()beginselect1
+> endgo"`a;b`
+< -- x;\n /\n*/\n#e\n\n;\n\n\n-- x;\n ' =1
+> /*/#e
+> '=1
+< ;* /*M!100000 b */ \\gcreate\n
+> */*M!100000b*/
+> create
+< a#b\n ; '\\\\'5--11 'a\\
+> a#b
+> '\\\\'5--11'a
+< ; \nñ; ñ;'a\\)\nbegin"a\\";b"
+> ñ
+> ñ
+> 'a\\)begin"a\\";b"
+< \n-- f\n --\n\n;\n--\n begin not atomic select 1; end\n\ndelimiter go\n\n
+> beginnotatomicselect1
+> enddelimitergo
+< # c;\n'it\\'s;' 1 /*!50003 a;b */\n//\n-- \n /* \ndelimiter go\n\n, 
+> 'it\\'s;'1/*!50003a
+> b*///--/*delimitergo,
+< ; ] [\n\ndelimiter ;\n `\n--\t;\n ; 
+> ][delimiter
+> `--;;
+< 1\\g # #d;\n select 1\n-- f\n 'a;b'\ndelimiter //\n\n\nDELIMITER ;;\n
+> 1
+> select1--f'a;b'delimiter//DELIMITER
+< begin not atomic select 1; end ['a;b'/* a;b */\n(1) /*!\n/*! 
+> beginnotatomicselect1
+> end['a;b'/*a;b*/(1)/*!/*!
+< $$\ncreate ;\n=1\n--\t;\n 
+> $$create
+> =1--;
+< ) '\\'\n--\n;'it''s;'
+> )'\\'--;'it''s
+> '
+< $$ as ; a#b\n'\\'\n
+> $$as
+> a#b'\\'
+< 'it''s;'$ */; -- \n\n1\n*/ /*+ h; */\\g
+> 'it''s;'$*/--
+> 1*//*+h;*/
+< \\g   --\t;\n\n`a;b` as\n`a;``b`\n/*M!100000 b */begin not atomic select 1; end 
+> `a;b`as`a;``b`/*M!100000b*/beginnotatomicselect1
+> end
+< `a;b`) ñ; create procedure p() begin select 1; end a\n
+> `a;b`)ñ
+> createprocedurep()beginselect1
+> enda
+< ñ; /* a;b */ -- \n [\n
+> ñ
+> [
+< create\n\ndelimiter go\n \ndelimiter ;\n "a\\";b" /* a;b */ 
+> createdelimitergodelimiter
+> "a\\";b"/*a;b*/
+< '\\\\' // /*;*/ $ \n\n`a;``b` 'it\\'s;'/*!50003 a;b */\n/*+ h; */\n
+> '\\\\'///*;*/$`a;``b`'it\\'s;'/*!50003a
+> b*//*+h;*/
+< ;  // category ; ] "a;""b"/*M!100000 b */# ( 
+> //category
+> ]"a;""b"/*M!100000b*/#(
+< create procedure p() begin select 1; end 'it''s;'\n
+> createprocedurep()beginselect1
+> end'it''s;'
+< 5--1\nend a#b\n 'a;b'\n/*!50003 a;b */ 
+> 5--1enda#b'a;b'/*!50003a
+> b*/
+< $\n\\G ñ; 
+> $
+> ñ
+< create procedure p() begin select 1; end \ndelimiter ;\n\n'it''s;' (1) (1) 
+> createprocedurep()beginselect1
+> enddelimiter
+> 'it''s;'(1)(1)
+< begin not atomic select 1; end\ndelimiter //\n # c;\n\na#b\n=1 /*;*/ ;; 1\n
+> beginnotatomicselect1
+> enddelimiter//#c;a#b=1/*;*/
+> 1
+< select 2 # c;\n\nas\n;end 
+> select2#c;as
+> end
+< 'a;b'a#b\n\nbegin not atomic select 1; end `a;b`\ndelimiter //\n\n-- \n 
+> 'a;b'a#bbeginnotatomicselect1
+> end`a;b`delimiter//--
+< -1 \ndelimiter ;\n select 1 end 
+> -1delimiter
+> select1end
+< ' ] `'it''s;' -- x;\n`a;``b` 
+> ']`'it''s
+> '--x;`a;``b`
+< /* a;b */\n*/ \n; go 
+> */
+> go
+< ''a;b'\n\ndelimiter //\n 
+> ''a
+> b'delimiter//
+< ``;\n''it''s;'\n# c;\n\n`a;``b`\ncreate procedure p() begin select 1; end --\t;\n 
+> ``
+> ''it''s
+> '#c;`a;``b`createprocedurep()beginselect1;end--;
+< 'it''s;' create 'it\\'s;';; ; \n\nDELIMITER ;;\n\n;ñ; /*! 
+> 'it''s;'create'it\\'s;'
+> ;ñ;/*!
+< select 1\ndelimiter ;\n /*;*/\ncategory 'it\\'s;'\n/\ngo as
+> select1delimiter
+> category'it\\'s;'/goas
+< ;\n/*! #d;\n\ndelimiter ;\n ñ;\n;create\n
+> /*!#d;delimiter
+> ñ
+> create
+< ;; /*! ;\n`\n\ndelimiter ;\n--\t;\n`a;b`\n# c;\n begin\n
+> /*!
+> `delimiter;--;`a
+> b`#c;begin
+< /*M!100000 b */ 'a;b'/*! ;;begin not atomic select 1; end\n;;case when 1 then 2 end ` \ndelimiter go\n 
+> /*M!100000b*/'a;b'/*!
+> beginnotatomicselect1
+> end
+> casewhen1then2end`delimitergo
+< case when 1 then 2 end create procedure p() begin select 1; end begin not atomic select 1; end\n\n#e\n\n$
+> casewhen1then2endcreateprocedurep()beginselect1
+> endbeginnotatomicselect1
+> end#e$
+< -- \n\n\\G ] ;*/ 
+> ]
+> */
+< ;\ncreatebegin not atomic select 1; end $$create/*!\n
+> createbeginnotatomicselect1
+> end$$create/*!
+< \n \n\n$$\n  case when 1 then 2 end; /*! \ndelimiter ;\n\n#d;\n\n
+> $$casewhen1then2end
+> /*!delimiter
+< -- \n\n; begin not atomic select 1; end
+> beginnotatomicselect1
+> end
+< ] \n-- f\n \nDELIMITER ;;\n ;'\n
+> ]--fDELIMITER
+> '
+< ' select 1 )\n'it\\'s;' go 'it''s;' ñ; end 
+> 'select1)'it\\'s
+> 'go'it''s
+> 'ñ;end
+< 'it\\'s;'\n1,\n; ) 
+> 'it\\'s;'1,
+> )
+< /*M!100000 b */,( 'a;b'\n; #\n'\\\\'\n
+> /*M!100000b*/,('a;b'#
+> '\\\\'
+< "a\\";b"\n; )\ndelimiter go\n 
+> "a\\";b"
+> )delimitergo
+< # c;\n 'it''s;''\n/*!50003 a;b */\n"a;b" category\n  \ndelimiter //\n\n'a;b' 
+> 'it''s;''/*!50003a;b*/"a;b"categorydelimiter//'a
+> b'
+< ñ; `a;b` end create procedure p() begin select 1; end\n\n#e\n a\n
+> ñ
+> `a;b`endcreateprocedurep()beginselect1
+> end#ea
+< -- x;\n\ncase when 1 then 2 end -- x;\n */ ; ; \n-- f\n\n;'\\\\'
+> casewhen1then2end--x;*/
+> '\\\\'
+< ; , #d;\n /*+ h; */`a;``b` (1)begin;  'a\\ 
+> ,#d;/*+h;*/`a;``b`(1)begin
+> 'a\\
+< 'it''s;' \ndelimiter ;\n '\\'/*;*/--\t;\n\n
+> 'it''s;'delimiter
+> '\\'/*;*/--;
+< 5--1\n$$ // ;begin\na#b\n \nDELIMITER ;;\n\n/*;*/
+> 5--1$$//
+> begina#bDELIMITER
+< a \nñ; /*!40101 set @a=1 */ ' # c;\n[\n
+> añ
+> /*!40101set@a=1*/'#c;[
+< #d;\n # c;\n select 2/*!50003 a;b */ \n-- f\n\n*
+> select2/*!50003a
+> b*/--f*
+< =1 a#b\n \nDELIMITER ;;\n\n\nDELIMITER ;;\n\n// create 
+> =1a#bDELIMITER
+> //create
+< /*!40101 set @a=1 */ \nDELIMITER ;;\n* go\nend ;;begin not atomic select 1; end\n$$\n
+> /*!40101set@a=1*/DELIMITER
+> *goend
+> beginnotatomicselect1
+> end$$
+< /*;*/select 1 /*!50003 a;b */select 2 
+> select1/*!50003a
+> b*/select2
+< /*!40101 set @a=1 */;; '\\' * 'it\\'s;' \ndelimiter go\n 
+> /*!40101set@a=1*/
+> '\\'*'it\\'s
+> 'delimitergo
+< 1 /* a;b */ #d;\n a#b\n\ndelimiter ;\n ; /*M!100000 b */ 
+> 1/*a;b*/#d;a#bdelimiter
+> /*M!100000b*/
+< case when 1 then 2 end\n'it''s;'/*+ h; *//*!40101 set @a=1 */ \\g\ncase when 1 then 2 end\n$\n
+> casewhen1then2end'it''s;'/*+h;*//*!40101set@a=1*/
+> casewhen1then2end$
+< '\\''it\\'s;'1\ndelimiter $$\n*/[ "a;""b" ñ;$$\n
+> '\\''it\\'s
+> '1delimiter$$*/["a;""b"ñ;$$
+< ]\ngo\n;  ; end\n# , 
+> ]go
+> end#,
+< 'a;b' /*M!100000 b */\nDELIMITER ;;\n] /*;*/ -1 begin not atomic select 1; end 
+> 'a;b'/*M!100000b*/DELIMITER
+> ]/*;*/-1beginnotatomicselect1
+> end
+< begin not atomic select 1; end\n// " 1 begin not atomic select 1; end
+> beginnotatomicselect1
+> end//"1beginnotatomicselect1;end
+< '\\\\' /* a;b */ begin not atomic select 1; end 'a\\ "a\\";b"\n// 
+> '\\\\'/*a;b*/beginnotatomicselect1
+> end'a\\"a\\";b"//
+< begin \nDELIMITER ;;\n / /*!40101 set @a=1 */ \n#e\n 
+> beginDELIMITER
+> //*!40101set@a=1*/#e
+< \ndelimiter //\n a#b\n\\gcreate 
+> a#b
+> create
+< begin not atomic select 1; end
+> beginnotatomicselect1
+> end
+< 1 select 1 ; /*! ; * 
+> 1select1
+> /*!
+> *
+< "a\\";b" \\G\na#b\n;;-- x;\n // //\n*/ $$ 
+> "a\\";b"
+> a#b
+> ////*/$$
+< /*!\n* /*!50003 a;b */\n
+> /*!*/*!50003a
+> b*/
+< `a;``b`\ncase when 1 then 2 end\\G/*! 
+> `a;``b`casewhen1then2end
+> /*!
+< \ncreate procedure p() begin select 1; end $
+> createprocedurep()beginselect1
+> end$
+< \\Gé\n'it''s;'( a#b\n ;\n/ /*+ h; */
+> é'it''s;'(a#b
+> //*+h;*/
+< create procedure p() begin select 1; end/ /*;*/ begin not atomic select 1; end; 
+> createprocedurep()beginselect1
+> end//*;*/beginnotatomicselect1
+> end
+< 'it''s;'\ncreate\n\\G\n\\G\n;\n\ndelimiter go\n [\n/* a;b */ #\n
+> 'it''s;'create
+> [/*a;b*/#
+< # c;\n\n/*!; é( */ '\\\\' select 2 
+> /*!
+> é(*/'\\\\'select2
+< 'a;b' as ] \n ) 'it\\'s;'begin not atomic select 1; end\n
+> 'a;b'as])'it\\'s;'beginnotatomicselect1
+> end
+< -- \n ; -- \n begin not atomic select 1; end/*!50003 a;b */\n\n\n(
+> beginnotatomicselect1
+> end/*!50003a
+> b*/(
+< case when 1 then 2 end\nselect 1 ;\n-- x;\nbegin not atomic select 1; end# c;\n case when 1 then 2 end'it''s;'\n
+> casewhen1then2endselect1
+> beginnotatomicselect1
+> end#c;casewhen1then2end'it''s;'
+< \\G\ndelimiter $$\n\n\ndelimiter ;\n -- \n\n, "\nselect 1"a\\";b"\n5--1 
+> ,"select1"a\\"
+> b"5--1
+< 'a;b'\né \n#e\n\\g 'it\\'s;' 
+> 'a;b'é#e
+> 'it\\'s;'
+< 'it''s;';asa#b\n category\n\\G\n\\G/*!50003 a;b */
+> 'it''s;'
+> asa#bcategory
+> /*!50003a
+> b*/
+< ;; ;\n--\nbegin not atomic select 1; end [ /* a;b */ 
+> beginnotatomicselect1
+> end[/*a;b*/
+< begin\ncase when 1 then 2 end\\G\n*/; 'a\\ /*M!100000 b */
+> begincasewhen1then2end
+> */
+> 'a\\/*M!100000b*/
+< \n-- f\n ñ;\n#e\n select 2 /*M!100000 b */1 "a;b" '\\\\'
+> ñ
+> select2/*M!100000b*/1"a;b"'\\\\'
+< (1)\n; ;  as\n, \ndelimiter ;\n\nñ;
+> (1)
+> as,delimiter
+> ñ
+< *;; (1)--\t;\n\n
+> *
+> (1)--;
+< --\t;\n\n-- \nas\n\ndelimiter ;\n * `a;``b`\n$$// 
+> asdelimiter
+> *`a;``b`$$//
+< " * "a;""b"   -1 /* 
+> "*"a
+> ""b"-1/*
+< \\G\n/*!50003 a;b */\n]\n
+> /*!50003a
+> b*/]
+< "a\\";b" as\nbegin /*!50003 a;b */\n$$ 
+> "a\\";b"asbegin/*!50003a
+> b*/$$
+< ;  ;;;\nñ;\n// ]\n\n-- f\n 
+> ñ
+> //]--f
+< 5--1 ;\n'a;b' /*!50003 a;b */\nñ;
+> 5--1
+> 'a;b'/*!50003a
+> b*/ñ
+< */\\g\n"a\\";b"/*\n-1
+> */
+> "a\\";b"/*-1

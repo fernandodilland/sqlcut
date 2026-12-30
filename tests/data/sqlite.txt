@@ -1,0 +1,1100 @@
+< x'00'\nexplain query plan create trigger g after insert on t begin select 1; end; a\naexplain query plan create trigger g after insert on t begin select 1; end; (1); /* c */ end -- d\n ;[a\n
+> x'00'explainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+> aaexplainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+> (1)
+> end--d
+> [a
+< select 2;end 
+> select2
+> end
+< case when 1 then 2 end '\nselect 1explain select 1 `a;``b`5--1 =1 'it''s;'
+> casewhen1then2end'select1explainselect1`a;``b`5--1=1'it''s
+> '
+< 1 explain query plan create trigger g after insert on t begin select 1; end; /* a;b */\n[a;b][a\nñ;/ 'a;b' 
+> 1explainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+> [a;b][añ;/'a;b'
+< explain query plan create trigger g after insert on t begin select 1; end; ;1 create   /*;*/\n$$ 
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> 1create/*;*/$$
+< explain create trigger g after insert on t begin select 1; end;\nbegin;; end/*create trigger=1temp\n5--1
+> explaincreatetriggergafterinsertontbeginselect1;end
+> begin
+> end/*createtrigger=1temp5--1
+< explain query plan create trigger g after insert on t begin select 1; end;\n* 
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> *
+< ñ; [a;b]
+> ñ
+> [a;b]
+< ; /* c */ end -- d\n ; ,`"a;b"\n#\n
+> end--d
+> ,`"a;b"#
+< triggerñ;create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end1 /*;*/\n
+> triggerñ
+> createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end;deletefromu;end1/*;*/
+< x'00' x'00' ; end /*\nbegin (1) temp `a;``b`explain
+> x'00'x'00'
+> end/*begin(1)temp`a;``b`explain
+< 'it''s;'; end\nbegin;trigger); /* c */ end -- d\n ;\n`a;``b`\n
+> 'it''s;'
+> endbegin
+> trigger)
+> end--d
+> `a;``b`
+< ; end;\n'a;b'\n`a;``b` ; /* c */ end -- d\n ; 
+> end
+> 'a;b'`a;``b`
+> end--d
+< ñ; begin; =1 a */ ñ; \n --1   
+> ñ
+> begin
+> =1a*/ñ
+< end; create temporary trigger g after delete on t begin select 1; end; create"a;""b" a\nexplain select 1 create\n
+> end
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> create"a;""b"aexplainselect1create
+< )end;$`a;b` 
+> )end
+> $`a;b`
+< # *; \n/*;*/ ; /* c */ end -- d\n ; create temporary trigger g after delete on t begin select 1; end; `a;b` a# 
+> #*
+> end--d
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> `a;b`a#
+< #\n; endexplain create trigger g after insert on t begin select 1; end;a$b[a;b] 
+> #
+> endexplaincreatetriggergafterinsertontbeginselect1
+> end
+> a$b[a;b]
+< create view v as select 1 tempcreate temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end\ncreate trigger g after insert on t begin select 1; end ; end;\n/* ; end; 
+> createviewvasselect1tempcreatetemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> endcreatetriggergafterinsertontbeginselect1
+> end
+> end
+! sin cerrar
+< (]\n/*;*/\nexplain select 1 create trigger g after insert on t begin select 1; end ; end; ' --1\n-- x;\n 
+> (]/*;*/explainselect1createtriggergafterinsertontbeginselect1
+> end
+> end
+> '--1--x;
+< # temp ;explain query plan create trigger g after insert on t begin select 1; end; 
+> #temp
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+< --;y\n explain create trigger g after insert on t begin select 1; end; explain create trigger g after insert on t begin select 1; end; explain select 1 é\n; end 
+> explaincreatetriggergafterinsertontbeginselect1;end
+> explaincreatetriggergafterinsertontbeginselect1;end
+> explainselect1é
+> end
+< [a;b] create\nbegin; 1  \n'\\'é
+> [a;b]createbegin
+> 1'\\'é
+< ;  'a;b'\n; begin;$$**/'it''s;' \n\n
+> 'a;b'
+> begin
+> $$**/'it''s;'
+< é\n; end explain select 1\n` 
+> é
+> endexplainselect1`
+< ]-- x;\n\ncreate trigger g after insert on t begin select 1; end -1 as $ [a;b]\n; end; *
+> ]--x;createtriggergafterinsertontbeginselect1
+> end-1as$[a;b]
+> end
+> *
+< create view v as select 1 explain create trigger g after insert on t begin select 1; end; *\n1 
+> createviewvasselect1explaincreatetriggergafterinsertontbeginselect1
+> end
+> *1
+< a$b\n,\n`a;b` a$bcreate trigger `a;b`ñ; [a;b] ; 
+> a$b,`a;b`a$bcreatetrigger`a;b`ñ
+> [a;b]
+< -1\n; \n;  (1) ; end /( select 1 
+> -1
+> (1)
+> end/(select1
+< create table trigger_x(a)begin; 'a;b' create trigger g after insert on t begin select 1; end  \nbeginbegin;\n; end;\n
+> createtabletrigger_x(a)begin
+> 'a;b'createtriggergafterinsertontbeginselect1
+> endbeginbegin
+> end
+< ; ; \n\ncreate table trigger_x(a)explain create trigger g after insert on t begin select 1; end;as\n--1 -- x;\n\n
+> createtabletrigger_x(a)explaincreatetriggergafterinsertontbeginselect1
+> end
+> as--1--x;
+< explain query plan create trigger g after insert on t begin select 1; end;\n (1)/* a;b */ a `a;b`
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> (1)/*a;b*/a`a;b`
+<  =1; create temporary trigger g after delete on t begin select 1; end;\n; create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end begin [a;b]\n
+> =1
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end;deletefromu;endbegin[a;b]
+< -1\ncreate trigger g after insert on t begin select 1; end $$
+> -1createtriggergafterinsertontbeginselect1
+> end$$
+< /\n--;y\n\n/*;*/ begin;x'00' ) 
+> /--;y/*;*/begin
+> x'00')
+< "a;b" ; end;\n--;y\n\n1 ; end , $$"a;b" 
+> "a;b"
+> end
+> 1
+> end,$$"a;b"
+< tempcreate view v as select 1 `a;``b`\n'\\'\ncreate table trigger_x(a)\ncreate temporary trigger g after delete on t begin select 1; end;-- x;\n 
+> tempcreateviewvasselect1`a;``b`'\\'createtabletrigger_x(a)createtemporarytriggergafterdeleteontbeginselect1
+> end
+< ; end\ncreate trigger g after insert on t begin select 1; end$'\nas /*-1explain query plan create trigger g after insert on t begin select 1; end; explain\n
+> endcreatetriggergafterinsertontbeginselect1
+> end$'as/*-1explainqueryplancreatetriggergafterinsertontbeginselect1;end;explain
+< --1 [a ; begin;\n) create trigger g after insert on t begin select 1; end;; end --;y\n\n
+> )createtriggergafterinsertontbeginselect1
+> end
+> end--;y
+< 'it''s;' 1explain create trigger g after insert on t begin select 1; end;\n; end;\n(1) 
+> 'it''s;'1explaincreatetriggergafterinsertontbeginselect1
+> end
+> end
+> (1)
+< *\n/*;*/ explain create trigger g after insert on t begin select 1; end;\n; é --;y\n 
+> */*;*/explaincreatetriggergafterinsertontbeginselect1
+> end
+> é--;y
+< a explain / ; end;; end 
+> aexplain/
+> end
+> end
+< a *  \n;\n; end;
+> a*
+> end
+< "a;""b"'\\' create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end) end 1 a$ba "a;b"\n
+> "a;""b"'\\'createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> end)end1a$ba"a;b"
+< select 1\n; ; $\n"a;b" explain )
+> select1
+> $"a;b"explain)
+< $ 'a;b'\ncreate temporary trigger g after delete on t begin select 1; end;\n
+> $'a;b'createtemporarytriggergafterdeleteontbeginselect1
+> end
+< 'it''s;'-- x;\n begin; (1)/*\n
+> 'it''s;'--x;begin
+> (1)/*
+<   as -1 temp\n; `a;``b`\n] "a;""b" 
+> as-1temp
+> `a;``b`]"a;""b"
+< asñ;\n` a create trigger `a;b` create table trigger_x(a) 
+> asñ
+> `acreatetrigger`a
+> b`createtabletrigger_x(a)
+< explain query plan create trigger g after insert on t begin select 1; end;\na\nbegin\ncreate trigger g after insert on t begin select 1; end; ] 'a;b' ,\n
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> abegincreatetriggergafterinsertontbeginselect1
+> end
+> ]'a;b',
+< `a;``b`\ncreate trigger ; end */\nas 
+> `a;``b`createtrigger
+> end*/as
+< create ñ; "a;""b"create trigger"
+> createñ
+> "a;""b"createtrigger"
+< ; ;\nexplain query plan create trigger g after insert on t begin select 1; end;\n[a;b]/*;*/ /*\n]\n
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> [a;b]/*;*//*]
+< =1 é ; endbegin;\nselect 1 
+> =1é
+> endbegin
+> select1
+< '\\' ; /* c */ end -- d\n ;`a;b` 'it''s;'\n
+> '\\'
+> end--d
+> `a;b`'it''s;'
+< `a;``b` [a;b] begin; (1)\n1x'00' trigger\n
+> `a;``b`[a;b]begin
+> (1)1x'00'trigger
+< case when 1 then 2 end a$b x'00'(select 1 ;a create trigger 
+> casewhen1then2enda$bx'00'(select1
+> acreatetrigger
+< 'it''s;' ; /* c */ end -- d\n ;; 
+> 'it''s;'
+> end--d
+< 'it''s;' ;\nselect 2 ; select 2 -1\n
+> 'it''s;'
+> select2
+> select2-1
+< explain query plan create trigger g after insert on t begin select 1; end; /* ; \n $$ a 
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+! sin cerrar
+< create view v as select 1 temp\n1 ;\n$ [(1)\n
+> createviewvasselect1temp1
+> $[(1)
+< create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end--;y\n\ncreate temporary trigger g after delete on t begin select 1; end;\ncreate trigger g after insert on t begin select 1; end\nexplain asend;; end;\n
+> createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end;deletefromu;end--;ycreatetemporarytriggergafterdeleteontbeginselect1;end
+> createtriggergafterinsertontbeginselect1;endexplainasend;;end
+< '\\'; (\n$$ */ create view v as select 1\n; trigger
+> '\\'
+> ($$*/createviewvasselect1
+> trigger
+< a -- x;\nend; ,
+> a--x;end
+> ,
+< select 2\ncase when 1 then 2 end\n* ;x'00'\ntrigger ;\n;( 
+> select2casewhen1then2end*
+> x'00'trigger
+> (
+< trigger  ; /* c */ end -- d\n ; case when 1 then 2 end\nas# * begin 
+> trigger
+> end--d
+> casewhen1then2endas#*begin
+< [a;b] `a;``b` explain query plan create trigger g after insert on t begin select 1; end;]\n$$ explain create trigger g after insert on t begin select 1; end; '-1
+> [a;b]`a;``b`explainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+> ]$$explaincreatetriggergafterinsertontbeginselect1
+> end
+> '-1
+< create 5--1\ncreate trigger g after insert on t begin select 1; end #\nexplain select 1   
+> create5--1createtriggergafterinsertontbeginselect1
+> end#explainselect1
+< create temporary trigger g after delete on t begin select 1; end; begin;;create table trigger_x(a)\nñ; temp (1)\n
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> begin
+> createtabletrigger_x(a)ñ
+> temp(1)
+< 'it''s;'\n-- x;\n\n"[a;b]\n"ñ; ; /* c */ end -- d\n ;create trigger g after insert on t begin select 1; end trigger 
+> 'it''s;'--x;"[a;b]"ñ
+> end--d
+> createtriggergafterinsertontbeginselect1;endtrigger
+< ; end;; \na$b `a;b` \n 
+> end
+> a$b`a;b`
+< --;y\n ;ñ; /\ncreate\n  \n[a 
+> ñ
+> /create[a
+< ; #ñ;create trigger\n$$1explain create trigger g after insert on t begin select 1; end; 
+> #ñ
+> createtrigger$$1explaincreatetriggergafterinsertontbeginselect1;end
+< explain query plan create trigger g after insert on t begin select 1; end;\n--;y\n\n*/-- x;\n a$b--;y\n\n/*
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> */--x;a$b--;y/*
+< "a;b"\nas temp\ncreate temporary trigger g after delete on t begin select 1; end;\nend;\n\n $ 
+> "a;b"astempcreatetemporarytriggergafterdeleteontbeginselect1
+> end
+> end
+> $
+< as\nexplain query plan create trigger g after insert on t begin select 1; end;\n[ create trigger\n$trigger 
+> asexplainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+> [createtrigger$trigger
+< trigger=1 \n explain "a;b" ; \n$$\n
+> trigger=1explain"a;b"
+> $$
+< explain query plan create trigger g after insert on t begin select 1; end; "-1 
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> "-1
+< \n ,-1 'a;b' ; /* c */ end -- d\n ; ' 
+> ,-1'a;b'
+> end--d
+> '
+< x'00' ,\n; 'it''s;' * 
+> x'00',
+> 'it''s;'*
+< ;    ; /* c */ end -- d\n ; /*create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end begin; create trigger\n
+> end--d
+! sin cerrar
+< ` explain ` ;; select 1
+> `explain`
+> select1
+< begin;create temporary trigger g after delete on t begin select 1; end;   temp \n\n/*;*/\nendtriggerx'00'
+> begin
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> temp/*;*/endtriggerx'00'
+< ;createñ;\n=1\n` é [a--1 ; 
+> createñ
+> =1`é[a--1;
+< $$ explain select 1 create trigger g after insert on t begin select 1; end case when 1 then 2 end ñ; explain query plan create trigger g after insert on t begin select 1; end;\né a , 
+> $$explainselect1createtriggergafterinsertontbeginselect1
+> endcasewhen1then2endñ
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> éa,
+< ; end; begin-1
+> end
+> begin-1
+< explain explain create trigger g after insert on t begin select 1; end; 
+> explainexplaincreatetriggergafterinsertontbeginselect1
+> end
+< select 2tempascreate temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end (1)begin temp */ 
+> select2tempascreatetemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> end(1)begintemp*/
+< a*\n; end;  é; 
+> a*
+> end
+> é
+< a $$'\nexplain select 1 trigger\n"a;b" (1)\n'it''s;'\n`a;b`
+> a$$'explainselect1trigger"a;b"(1)'it''s
+> '`a;b`
+< ; 1\nñ;'it''s;' create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end\n
+> 1ñ
+> 'it''s;'createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> end
+< create\n5--1 ) (1)\ncreate temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end\n5--1 trigger ; \nend; 
+> create5--1)(1)createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> end5--1trigger;end
+< /\ncreate table trigger_x(a)  temp\n; 'it''s;' ; /* c */ end -- d\n ;\n
+> /createtabletrigger_x(a)temp
+> 'it''s;'
+> end--d
+< `a;b`; , [a;b] 5--1 , ;\n`a;``b`\n
+> `a;b`
+> ,[a;b]5--1,;`a;``b`
+< $$'it''s;' ; /* c */ end -- d\n ; create table trigger_x(a)$$* 
+> $$'it''s;'
+> end--d
+> createtabletrigger_x(a)$$*
+< trigger"a;b"; /* c */ end -- d\n ;create view v as select 1 '\\' ] create temporary trigger g after delete on t begin select 1; end; [a#
+> trigger"a;b"
+> end--d
+> createviewvasselect1'\\']createtemporarytriggergafterdeleteontbeginselect1
+> end
+> [a#
+< explain begin;\nselect 2end ; a */ "a;""b"explain select 1
+> explainbegin
+> select2end
+> a*/"a;""b"explainselect1
+< \n\nend ;select 1 create table trigger_x(a)\n/* a;b */\ntemp 
+> end
+> select1createtabletrigger_x(a)/*a;b*/temp
+< --1\n"a;""b"/* a;b */ ;\n`a;b`[a;b][a\n
+> "a;""b"/*a;b*/
+> `a;b`[a;b][a
+< `a;``b`\nend "a;b"/\nbegin create temporary trigger g after delete on t begin select 1; end; explain query plan create trigger g after insert on t begin select 1; end;\n*/ 'a;b'\n
+> `a;``b`end"a;b"/begincreatetemporarytriggergafterdeleteontbeginselect1
+> end
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> */'a;b'
+<  \ncreate view v as select 1\nas\n; ' 
+> createviewvasselect1as
+> '
+< create temporary trigger g after delete on t begin select 1; end; " ; [acreate trigger g after insert on t begin select 1; end create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end  \né\n
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> ";[acreatetriggergafterinsertontbeginselect1;endcreatetemptriggergafterinsertontbeginupdatetseta=casewhenathen1end;deletefromu;endé
+< case when 1 then 2 end\n;\n; [a# 
+> casewhen1then2end
+> [a#
+< 5--1 x'00'\nbegin; 'it''s;' $* ; end;\n$ 
+> 5--1x'00'begin
+> 'it''s;'$*
+> end
+> $
+< trigger create trigger g after insert on t begin select 1; end \nexplain select 1\n; end;\n'a;b' [\n;
+> triggercreatetriggergafterinsertontbeginselect1
+> endexplainselect1
+> end
+> 'a;b'[;
+< ñ;\n* [begin; [a\n( 
+> ñ
+> *[begin;[a(
+< begin 'it''s;';end 
+> begin'it''s;'
+> end
+< select 1 ' ,'a;b' /*\n1 
+> select1','a
+> b'/*1
+< begin;\nexplain `a;``b`\n] create table trigger_x(a)\n
+> begin
+> explain`a;``b`]createtabletrigger_x(a)
+< ; /* c */ end -- d\n ; '\\'' [a"a;""b"\n'\\' create\ncreate\n \n
+> end--d
+> '\\''[a"a;""b"'\\'createcreate
+< a$b end-- x;\n ; /* c */ end -- d\n ; begin;\nend; "a;b" ; end ;
+> a$bend--x;
+> end--d
+> begin
+> end
+> "a;b"
+> end
+< explain query plan create trigger g after insert on t begin select 1; end;\nbegin;
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> begin
+< #select 2 ñ;-1 $$ x'00'a end )
+> #select2ñ
+> -1$$x'00'aend)
+< "a;b" case when 1 then 2 end; \n$ a -- x;\n
+> "a;b"casewhen1then2end
+> $a--x;
+< [a;b] create trigger g after insert on t begin select 1; end\n"a;b" * case when 1 then 2 end
+> [a;b]createtriggergafterinsertontbeginselect1
+> end"a;b"*casewhen1then2end
+< 5--1-- x;\n] x'00' [a;b] a explaintemp explain query plan create trigger g after insert on t begin select 1; end; 
+> 5--1--x;]x'00'[a;b]aexplaintempexplainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+< "a;""b"begin;/* a;b */ [a;b]\né\nas ]`
+> "a;""b"begin
+> [a;b]éas]`
+< ] =1\n/ ,\ntemp/* a;b */create temporary trigger g after delete on t begin select 1; end; 
+> ]=1/,temp/*a;b*/createtemporarytriggergafterdeleteontbeginselect1
+> end
+< $\nend explain query plan create trigger g after insert on t begin select 1; end;, 
+> $endexplainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+> ,
+< explain begin; case when 1 then 2 end\nx'00' select 1select 1
+> explainbegin
+> casewhen1then2endx'00'select1select1
+< *\nexplain;\n=1\n1\ncreate view v as select 1\n
+> *explain
+> =11createviewvasselect1
+< `a;``b` begin; [create"a;b" explain select 1 5--1\n
+> `a;``b`begin
+> [create"a;b"explainselect15--1
+< -- x;\n'it''s;'\n=1'it''s;' ; ; /* c */ end -- d\n ; 
+> 'it''s;'=1'it''s;'
+> end--d
+< explain create trigger g after insert on t begin select 1; end; create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end=1 
+> explaincreatetriggergafterinsertontbeginselect1;end
+> createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end;deletefromu;end=1
+< begincreate trigger g after insert on t begin select 1; end explain select 1 $create trigger g after insert on t begin select 1; endexplain /*;*/ 
+> begincreatetriggergafterinsertontbeginselect1
+> endexplainselect1$createtriggergafterinsertontbeginselect1
+> endexplain/*;*/
+< ) ) -1 create trigger g after insert on t begin select 1; end 
+> ))-1createtriggergafterinsertontbeginselect1
+> end
+< ;end;=1 -1\ntemp\n] create1 
+> end
+> =1-1temp]create1
+< explain select 1\ntrigger */; end\n
+> explainselect1trigger*/
+> end
+< explain create trigger g after insert on t begin select 1; end;(1);  -- x;\n\n/*;*/\n) $$$$\nselect 1\n
+> explaincreatetriggergafterinsertontbeginselect1;end
+> (1)
+> )$$$$select1
+< asñ;` a\n$$ create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end\n"a;""b" ;\n\n 
+> asñ
+> `a$$createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end;deletefromu;end"a;""b";
+< ; /* c */ end -- d\n ;\nselect 1 as create view v as select 1\n
+> end--d
+> select1ascreateviewvasselect1
+<   "a;""b"\ntrigger  \n\n ; #) 
+> "a;""b"trigger
+> #)
+< éexplain select 1 explain create trigger g after insert on t begin select 1; end;*/ 
+> éexplainselect1explaincreatetriggergafterinsertontbeginselect1
+> end
+> */
+< =1\n;/*\n/ `a;b` createexplain select 1$$\n
+> =1
+! sin cerrar
+<   ;' ; --1create trigger'it''s;' 
+> ';--1createtrigger'it''s
+> '
+< x'00'\n\n [a;b] explain\n(1) create table trigger_x(a); /* c */ end -- d\n ;
+> x'00'[a;b]explain(1)createtabletrigger_x(a)
+> end--d
+< create table trigger_x(a); end;"a;b"\ncreate trigger # \n\ncreate table trigger_x(a)
+> createtabletrigger_x(a)
+> end
+> "a;b"createtrigger#createtabletrigger_x(a)
+< /* a;b */ a$ba [a;b]\nend;\n; end;\n/*;*/ 'a;b' 
+> a$ba[a;b]end
+> end
+> 'a;b'
+< case when 1 then 2 end\ncreate trigger ' 'a;b' 
+> casewhen1then2endcreatetrigger''a
+> b'
+< --;y\n,explain create trigger g after insert on t begin select 1; end; create view v as select 1 
+> ,explaincreatetriggergafterinsertontbeginselect1
+> end
+> createviewvasselect1
+< end; ; end; /*;*/ 5--1 1 -- x;\n
+> end
+> end
+> 5--11--x;
+< $$;[aend;\n;\ncase when 1 then 2 end create temporary trigger g after delete on t begin select 1; end; 
+> $$
+> [aend;;casewhen1then2endcreatetemporarytriggergafterdeleteontbeginselect1;end;
+< create table trigger_x(a) (\nexplain create trigger g after insert on t begin select 1; end;; [a =1 é\n
+> createtabletrigger_x(a)(explaincreatetriggergafterinsertontbeginselect1
+> end
+> [a=1é
+< ; ;create table trigger_x(a)\n;\nexplain select 1) 
+> createtabletrigger_x(a)
+> explainselect1)
+< ;\n*/ ;/*\n--;y\nend;\n
+> */
+! sin cerrar
+< "a;""b" case when 1 then 2 end é select 2 create trigger g after insert on t begin select 1; end #\n
+> "a;""b"casewhen1then2endéselect2createtriggergafterinsertontbeginselect1
+> end#
+< / ;\n` /*;*/ as` -1; /* c */ end -- d\n ; \n\n
+> /
+> `/*;*/as`-1
+> end--d
+< /*;*/\n*/ ;\n[a;b]'a;b' \n ) explain select 1\n
+> */
+> [a;b]'a;b')explainselect1
+< ;\nexplain query plan create trigger g after insert on t begin select 1; end;\n'it''s;'\n
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> 'it''s;'
+< "a;""b"create table trigger_x(a)$$ create trigger g after insert on t begin select 1; end /* a;b */\n
+> "a;""b"createtabletrigger_x(a)$$createtriggergafterinsertontbeginselect1
+> end/*a;b*/
+< ; end; '\\' `[a begin select 1 \n;\n; 
+> end
+> '\\'`[abeginselect1;;
+< [a;b] / ; 'a;b' 'it''s;' temp\n
+> [a;b]/
+> 'a;b''it''s;'temp
+< create /* ; /* c */ end -- d\n ;\n\n\n'it''s;' end;-1 
+> create/*;/*c*/end--d
+> 'it''s;'end
+> -1
+< tempcreate ; 'select 1 ; "a;""b" create temporary trigger g after delete on t begin select 1; end; é
+> tempcreate
+> 'select1;"a;""b"createtemporarytriggergafterdeleteontbeginselect1;end;é
+< ; /* c */ end -- d\n ; ; explain create trigger g after insert on t begin select 1; end;,\n--;y\n [a 
+> end--d
+> explaincreatetriggergafterinsertontbeginselect1;end
+> ,--;y[a
+< --1\n(1)\né --;y\n\n'\\' a$bend; create trigger g after insert on t begin select 1; end; end;
+> (1)é--;y'\\'a$bend
+> createtriggergafterinsertontbeginselect1;end
+> end
+< )explain query plan create trigger g after insert on t begin select 1; end; select 1 /* a;b */\n
+> )explainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+> select1/*a;b*/
+< 'it''s;' /*;*/ explain query plan create trigger g after insert on t begin select 1; end; 
+> 'it''s;'/*;*/explainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+< trigger; \na\nñ; ` ;\nexplain select 1\n
+> trigger
+> añ
+> `;explainselect1
+< explain select 1\n;`a;``b` explain select 1/*;*/end;create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end
+> explainselect1
+> `a;``b`explainselect1/*;*/end
+> createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end;deletefromu;end
+< begin;'a;b' `\n\n ; 
+> begin
+> 'a;b'`;
+< begin 'a;b'\n'it''s;'`a;b` select 2 # a ; end; 
+> begin'a;b''it''s;'`a;b`select2#a
+> end
+< 'it''s;' ]create temporary trigger g after delete on t begin select 1; end; a$b 
+> 'it''s;']createtemporarytriggergafterdeleteontbeginselect1
+> end
+> a$b
+< a$b) 'explain create trigger g after insert on t begin select 1; end; \n 'a;b'\n; end\ncreate view v as select 1 ; 
+> a$b)'explaincreatetriggergafterinsertontbeginselect1;end;'a
+> b';endcreateviewvasselect1;
+< # [a;b]\n 'a;b' =1\ntrigger x'00'  create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end\n
+> #[a;b]'a;b'=1triggerx'00'createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> end
+< )\nend; " 'it''s;' 1 ) 'explain query plan create trigger g after insert on t begin select 1; end;
+> )end
+> "'it''s;'1)'explainqueryplancreatetriggergafterinsertontbeginselect1;end;
+< case when 1 then 2 end\n;\n;  create\n'\\'begin;\na$bcreate temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end end 
+> casewhen1then2end
+> create'\\'begin
+> a$bcreatetemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> endend
+< 5--1\ncreate temporary trigger g after delete on t begin select 1; end;\n5--1 as\n[a\ncreate temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end 
+> 5--1createtemporarytriggergafterdeleteontbeginselect1
+> end
+> 5--1as[acreatetemptriggergafterinsertontbeginupdatetseta=casewhenathen1end;deletefromu;end
+< a$b\nx'00' (   --;y\n; end;*1\n\n\n
+> a$bx'00'(--;y
+> end
+> *1
+< ,\n$ create table trigger_x(a) explain create trigger g after insert on t begin select 1; end; 
+> ,$createtabletrigger_x(a)explaincreatetriggergafterinsertontbeginselect1
+> end
+< ; end; 'a;b'/* a;b */explain a '\\'create\n
+> end
+> 'a;b'/*a;b*/explaina'\\'create
+< ,temp\n,`a;b` `a;``b` ; [a [
+> ,temp,`a;b``a;``b`
+> [a[
+< select 2\n)a$b\n;\n=1explain 
+> select2)a$b
+> =1explain
+< end;a éend ; end;\nexplain select 1\ncreate trigger\ncreate table trigger_x(a) 
+> end
+> aéend
+> end
+> explainselect1createtriggercreatetabletrigger_x(a)
+< explain query plan create trigger g after insert on t begin select 1; end; */ /\n=1\n] select 2 create view v as select 1 ;
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> *//=1]select2createviewvasselect1
+< 'a;b' ; ` explainas 
+> 'a;b'
+> `explainas
+< /*;*/ $ ` case when 1 then 2 end\n`a;b`  ( 
+> $`casewhen1then2end`a
+> b`(
+< `a;``b` explain select 1'it''s;' $\n]triggercreate temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; endtrigger
+> `a;``b`explainselect1'it''s;'$]triggercreatetemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> endtrigger
+< explain query plan create trigger g after insert on t begin select 1; end; / $$ $ ;$$\n 
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> /$$$
+> $$
+< as =1 create trigger g after insert on t begin select 1; end 
+> as=1createtriggergafterinsertontbeginselect1
+> end
+< create; end; 
+> create
+> end
+< trigger; /* c */ end -- d\n ; 
+> trigger
+> end--d
+< ;  create temporary trigger g after delete on t begin select 1; end; create 'it''s;'[a;b] \n\n; end; ;\n
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> create'it''s;'[a;b]
+> end
+< create temporary trigger g after delete on t begin select 1; end; / create trigger)\nexplain create trigger g after insert on t begin select 1; end;
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> /createtrigger)explaincreatetriggergafterinsertontbeginselect1
+> end
+< begin;begin;create temporary trigger g after delete on t begin select 1; end;\n\n explain query plan create trigger g after insert on t begin select 1; end; 
+> begin
+> begin
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+< trigger\n=1-1 create view v as select 1 end;\nas\nexplain query plan create trigger g after insert on t begin select 1; end;create table trigger_x(a) 
+> trigger=1-1createviewvasselect1end
+> asexplainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+> createtabletrigger_x(a)
+< x'00' ;\n;trigger end;
+> x'00'
+> triggerend
+< 1 case when 1 then 2 end\n; end[a;b] create view v as select 1a explain select 1 
+> 1casewhen1then2end
+> end[a;b]createviewvasselect1aexplainselect1
+< "a;b" as explain create trigger g after insert on t begin select 1; end; ; explain select 15--1
+> "a;b"asexplaincreatetriggergafterinsertontbeginselect1
+> end
+> explainselect15--1
+< explain query plan create trigger g after insert on t begin select 1; end;\nselect 1\n
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> select1
+< explain query plan create trigger g after insert on t begin select 1; end; $$\n/*;*/ explain create trigger g after insert on t begin select 1; end;\n`"\nx'00' 
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> $$/*;*/explaincreatetriggergafterinsertontbeginselect1
+> end
+> `"x'00'
+< explain create trigger g after insert on t begin select 1; end; * '\\'
+> explaincreatetriggergafterinsertontbeginselect1;end
+> *'\\'
+< ; 'it''s;'trigger\n; end" é create trigger 
+> 'it''s;'trigger
+> end"écreatetrigger
+< create trigger end\n, begin\n; end; */ 
+> createtriggerend,begin;end
+> */
+< create ; -- x;\n\n$ select 2\n/*\n
+> create
+> $select2/*
+< ñ;\n; create view v as select 1'\\'#; \n)   
+> ñ
+> createviewvasselect1'\\'#
+> )
+< explain query plan create trigger g after insert on t begin select 1; end; 1\n'\n\né\n;\na create trigger 
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> 1'é;acreatetrigger
+< $$begin;\n;  create temporary trigger g after delete on t begin select 1; end; create view v as select 1ñ;=1\n
+> $$begin
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> createviewvasselect1ñ
+> =1
+< trigger é;' 
+> triggeré
+> '
+< ñ;end;/ ;'it''s;' (1)\nexplainexplain
+> ñ
+> end
+> /
+> 'it''s;'(1)explainexplain
+< begin; explain select 1--1 
+> begin
+> explainselect1--1
+< ; ;  ; a\n$$ ;; end; 
+> a$$
+> end
+< ( =1\nñ;x'00' 
+> (=1ñ
+> x'00'
+< /* a;b *// ; end\n;--;y\n\n/* a;b */; end;
+> /
+> end
+> end
+< begin;\n`a;b` ` --1 "a;""b" 'it''s;' `\ncreate trigger\né\n
+> begin
+> `a;b``--1"a;""b"'it''s;'`createtriggeré
+< 5--1\nexplain query plan create trigger g after insert on t begin select 1; end; ;\nbegin 
+> 5--1explainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+> begin
+< select 1 end;\n1'a;b'
+> select1end
+> 1'a;b'
+< #\nexplain create trigger g after insert on t begin select 1; end; ; end;, [ /* a;b */\n[\nexplain query plan create trigger g after insert on t begin select 1; end;\n*/ 
+> #explaincreatetriggergafterinsertontbeginselect1
+> end
+> end
+> ,[/*a;b*/[explainqueryplancreatetriggergafterinsertontbeginselect1;end;*/
+< é/*;*/ ñ; 'a;b'" $$\n
+> é/*;*/ñ
+> 'a;b'"$$
+< ; \n;$$\n1 `a;``b` ; explain select 1 
+> $$1`a;``b`
+> explainselect1
+< a$b \n;\n' 
+> a$b
+> '
+< ; /* c */ end -- d\n ; [a;b] * =1  \n-- x;\n\ncase when 1 then 2 end\nbegin
+> end--d
+> [a;b]*=1--x;casewhen1then2endbegin
+< ; ; /* c */ end -- d\n ;'it''s;'select 1 /*;*/ select 1 select 2 explain query plan create trigger g after insert on t begin select 1; end;\n
+> end--d
+> 'it''s;'select1/*;*/select1select2explainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+< */x'00' "a;b"create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end\n"a;b"é\n'\ncreate view v as select 1\né
+> */x'00'"a;b"createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> end"a;b"é'createviewvasselect1é
+< ; /* c */ end -- d\n ;\n; end
+> end--d
+> end
+< 'a;b'create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end\n \n`a;``b` \n "a;b"'a;b' ; 
+> 'a;b'createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> end`a;``b`"a;b"'a;b'
+< `a;``b`x'00'\ntemp "a;b"\n; =1; 
+> `a;``b`x'00'temp"a;b"
+> =1
+< create table trigger_x(a) `a;b`\n;\nend\n/*;*// [a;b]\nexplain select 1 ; \n
+> createtabletrigger_x(a)`a;b`
+> end/*;*//[a;b]explainselect1
+< explain begin\nbegin; create5--1\n,\n' ) /* a;b */\n
+> explainbeginbegin
+> create5--1,')/*a;b*/
+< ; /* c */ end -- d\n ; /* a;b */\n; /* c */ end -- d\n ; explain -- x;\n\ncase when 1 then 2 end\n`a;``b`,
+> end--d
+> end--d
+> explain--x;casewhen1then2end`a;``b`,
+< begin;'\\'\ntemp a$b create table trigger_x(a)\n'a;b' a$b é ;\n
+> begin
+> '\\'tempa$bcreatetabletrigger_x(a)'a;b'a$bé
+< 'it''s;'\nend; )explain create trigger g after insert on t begin select 1; end; */ begin; create trigger g after insert on t begin select 1; end 1\n] 
+> 'it''s;'end
+> )explaincreatetriggergafterinsertontbeginselect1
+> end
+> */begin
+> createtriggergafterinsertontbeginselect1;end1]
+< `a;``b`\n/* create trigger\n[a;b]\n; /* c */ end -- d\n ; create trigger g after insert on t begin select 1; end
+> `a;``b`/*createtrigger[a;b];/*c*/end--d
+> createtriggergafterinsertontbeginselect1;end
+< explain create trigger g after insert on t begin select 1; end; ' ; 
+> explaincreatetriggergafterinsertontbeginselect1;end
+> ';
+< end; create view v as select 1\nexplain\n" -- x;\n\n;explain query plan create trigger g after insert on t begin select 1; end;; '\n
+> end
+> createviewvasselect1explain"--x;;explainqueryplancreatetriggergafterinsertontbeginselect1;end;;'
+< a$b/* a;b */create temporary trigger g after delete on t begin select 1; end; /* a;b */\n-- x;\n\n
+> a$b/*a;b*/createtemporarytriggergafterdeleteontbeginselect1
+> end
+< temp asend;\ncase when 1 then 2 endtemp (\n/* a;b */]\n
+> tempasend
+> casewhen1then2endtemp(/*a;b*/]
+< "a;b" temp explain\ncreate temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; endcreate temporary trigger g after delete on t begin select 1; end; * case when 1 then 2 end\n--1 create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end 
+> "a;b"tempexplaincreatetemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> endcreatetemporarytriggergafterdeleteontbeginselect1
+> end
+> *casewhen1then2end--1createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end;deletefromu;end
+< x'00'\nñ;\n*$$ /* 
+> x'00'ñ
+> *$$/*
+< '\\'\n5--1\ncreate table trigger_x(a) end; \n ; ; end\nselect 1\n'\\'
+> '\\'5--1createtabletrigger_x(a)end
+> endselect1'\\'
+< create trigger ,\nbegin; create temporary trigger g after delete on t begin select 1; end;; /* c */ end -- d\n ; trigger\n
+> createtrigger,begin;createtemporarytriggergafterdeleteontbeginselect1;end
+> end--d
+> trigger
+< end;* é5--1écreate trigger\n\n\n; /* c */ end -- d\n ;\n; end
+> end
+> *é5--1écreatetrigger
+> end--d
+> end
+< create temporary trigger g after delete on t begin select 1; end;; end; end ; /* c */ end -- d\n ;\n
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> end
+> end
+> end--d
+< begin;explain query plan create trigger g after insert on t begin select 1; end;)#5--1 /* a;b */ )\nexplain\n
+> begin
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> )#5--1/*a;b*/)explain
+< ñ; ( as\na$b ; end\n'\nas ;
+> ñ
+> (asa$b
+> end'as;
+< `a;``b`create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end\n;explain query plan create trigger g after insert on t begin select 1; end;
+> `a;``b`createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> end
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+< # `a;``b` case when 1 then 2 end\n,\n'\\' create trigger g after insert on t begin select 1; end as 
+> #`a;``b`casewhen1then2end,'\\'createtriggergafterinsertontbeginselect1
+> endas
+<   create view v as select 1\n"a;""b" create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end\nexplain explain$\n$
+> createviewvasselect1"a;""b"createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> endexplainexplain$$
+< (\n'it''s;'(\n;  (1) 
+> ('it''s;'(
+> (1)
+< "a;b" --;y\n a\ncreate temporary trigger g after delete on t begin select 1; end;; /*
+> "a;b"--;yacreatetemporarytriggergafterdeleteontbeginselect1
+> end
+! sin cerrar
+< begin;create view v as select 1\nexplain create trigger g after insert on t begin select 1; end; ; end a ; end;\n-- x;\n; $ 
+> begin
+> createviewvasselect1explaincreatetriggergafterinsertontbeginselect1
+> end
+> enda
+> end
+> $
+< create create temporary trigger g after delete on t begin select 1; end;\n] trigger1 -1 ; /* c */ end -- d\n ;; endcreate
+> createcreatetemporarytriggergafterdeleteontbeginselect1
+> end
+> ]trigger1-1
+> end--d
+> endcreate
+< 'a;b' "a;""b" ;\n; end\n1\n" =1 ñ; 
+> 'a;b'"a;""b"
+> end1"=1ñ;
+< é"a;b"; /* a;b */1 ' end\n] create trigger
+> é"a;b"
+> 1'end]createtrigger
+< /* a;b */ `a;b` 5--1 \n ;\n`a;``b` 'a;b' [ñ;
+> `a;b`5--1
+> `a;``b`'a;b'[ñ;
+< explain query plan create trigger g after insert on t begin select 1; end; ]\n/* a;b */\n;  ,\n; /* c */ end -- d\n ;/\nexplain select 1`a;b` 
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> ]/*a;b*/
+> ,
+> end--d
+> /explainselect1`a;b`
+< create trigger g after insert on t begin select 1; end\n;  trigger\n/*;*/create temporary trigger g after delete on t begin select 1; end; 'it''s;'\n
+> createtriggergafterinsertontbeginselect1;end
+> trigger/*;*/createtemporarytriggergafterdeleteontbeginselect1
+> end
+> 'it''s;'
+< ; end ;  *
+> end
+> *
+< as\ncreate temporary trigger g after delete on t begin select 1; end;
+> ascreatetemporarytriggergafterdeleteontbeginselect1
+> end
+< -1explaincreate temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end =1 \n\n" $$ 
+> -1explaincreatetemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> end=1"$$
+< create trigger g after insert on t begin select 1; end explain create trigger g after insert on t begin select 1; end; explain create trigger g after insert on t begin select 1; end;\n[\n=1
+> createtriggergafterinsertontbeginselect1;endexplaincreatetriggergafterinsertontbeginselect1;end
+> explaincreatetriggergafterinsertontbeginselect1;end
+> [=1
+< ; /* c */ end -- d\n ; ; end; /a$b 
+> end--d
+> end
+> /a$b
+< $\n1 ñ; [a explain query plan create trigger g after insert on t begin select 1; end;'create temporary trigger g after delete on t begin select 1; end; 'a;b''\\'
+> $1ñ
+> [aexplainqueryplancreatetriggergafterinsertontbeginselect1;end;'createtemporarytriggergafterdeleteontbeginselect1;end;'a;b''\\'
+< create( explain query plan create trigger g after insert on t begin select 1; end; select 2 ]create table trigger_x(a)
+> create(explainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+> select2]createtabletrigger_x(a)
+< begin; ] `
+> begin
+> ]`
+< case when 1 then 2 end ; create table trigger_x(a)explain*/
+> casewhen1then2end
+> createtabletrigger_x(a)explain*/
+< é\nexplain select 1--;y\nend; [ #\n
+> éexplainselect1--;yend
+> [#
+< )\ncreate temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end explain create trigger g after insert on t begin select 1; end; end\n
+> )createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> endexplaincreatetriggergafterinsertontbeginselect1
+> end
+> end
+< x'00' explain query plan create trigger g after insert on t begin select 1; end;\na$b\n1a 
+> x'00'explainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+> a$b1a
+< ;explain create trigger g after insert on t begin select 1; end; explain query plan create trigger g after insert on t begin select 1; end;
+> explaincreatetriggergafterinsertontbeginselect1;end
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+< create temporary trigger g after delete on t begin select 1; end;[a;b] "a;""b" 
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> [a;b]"a;""b"
+< `a;b`\n#\n--;y\n ; 1 
+> `a;b`#--;y
+> 1
+< case when 1 then 2 end\n\n\n/* a;b */begin;create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end case when 1 then 2 end\ntemp '\\'\n
+> casewhen1then2end/*a;b*/begin
+> createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end;deletefromu;endcasewhen1then2endtemp'\\'
+< , explain query plan create trigger g after insert on t begin select 1; end;--1\n/*;*/trigger , [
+> ,explainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+> trigger,[
+< ;\n\n\n/* a;b */ ; \n)\n; create view v as select 1 --1; end\n
+> )
+> createviewvasselect1--1;end
+< # explaincase when 1 then 2 end end ñ; ; /* c */ end -- d\n ; ` 
+> #explaincasewhen1then2endendñ
+> end--d
+> `
+< "a;""b" 'it''s;' temp create trigger g after insert on t begin select 1; end a$b
+> "a;""b"'it''s;'tempcreatetriggergafterinsertontbeginselect1
+> enda$b
+< ;select 2; ; `a;``b` ; /* c */ end -- d\n ; begin;\n
+> select2
+> `a;``b`
+> end--d
+> begin
+< "a;b" *; --;y\n a$b $ select 1 [ 
+> "a;b"*
+> a$b$select1[
+< begin;explain select 1 
+> begin
+> explainselect1
+< `\n`a;``b` * explain create trigger g after insert on t begin select 1; end; 
+> ``a
+> ``b`*explaincreatetriggergafterinsertontbeginselect1;end;
+< as\n'it''s;' create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end\n/* 
+> as'it''s;'createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> end/*
+< `a;``b` \n; end x'00'[a;b]\nexplain select 1explain query plan create trigger g after insert on t begin select 1; end; 
+> `a;``b`
+> endx'00'[a;b]explainselect1explainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+< select 1\n#\nbegin; begin; 
+> select1#begin
+> begin
+< explain query plan create trigger g after insert on t begin select 1; end;create temporary trigger g after delete on t begin select 1; end; 
+> explainqueryplancreatetriggergafterinsertontbeginselect1;end
+> createtemporarytriggergafterdeleteontbeginselect1;end
+< explain create trigger g after insert on t begin select 1; end; 'a;b' end\nbegin; create temporary trigger g after delete on t begin select 1; end; end; 'a;b' select 1
+> explaincreatetriggergafterinsertontbeginselect1;end
+> 'a;b'endbegin
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> end
+> 'a;b'select1
+< ; end;(1) '
+> end
+> (1)'
+< ñ; --1\nselect 2\n[ )
+> ñ
+> select2[)
+< ; begin $$ ; ; end\n5--1\n; end explain create trigger g after insert on t begin select 1; end; *
+> begin$$
+> end5--1
+> endexplaincreatetriggergafterinsertontbeginselect1
+> end
+> *
+< ; end; [a;b]a$b ; 
+> end
+> [a;b]a$b
+< ñ;select 2 ; /* c */ end -- d\n ;5--1\n# 
+> ñ
+> select2
+> end--d
+> 5--1#
+< end ; ;trigger 
+> end
+> trigger
+< ' ) temp 'it''s;'\n as x'00'\na$b 
+> ')temp'it''s
+> 'asx'00'a$b
+< begin x'00'a$b;explain\ncreate trigger g after insert on t begin select 1; end\nexplain create trigger g after insert on t begin select 1; end;\n/*;*/\n--1
+> beginx'00'a$b
+> explaincreatetriggergafterinsertontbeginselect1;endexplaincreatetriggergafterinsertontbeginselect1;end
+< a$bñ;\n'\\'\n5--1'it''s;' begin ] '\\'; /* c */ end -- d\n ;
+> a$bñ
+> '\\'5--1'it''s;'begin]'\\';/*c*/end--d
+< `a;``b` create temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end --1 é `a;``b`\nselect 2\n
+> `a;``b`createtemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> end--1é`a;``b`select2
+< ;  create trigger g after insert on t begin select 1; end;;\n$ 5--1begin -- x;\n\n"\n
+> createtriggergafterinsertontbeginselect1;end
+> $5--1begin--x;"
+< explain create trigger g after insert on t begin select 1; end; explain\nexplain create trigger g after insert on t begin select 1; end;\n\n
+> explaincreatetriggergafterinsertontbeginselect1;end
+> explainexplaincreatetriggergafterinsertontbeginselect1
+> end
+< end; temp\ncreate temp trigger g after insert on t begin update t set a=case when a then 1 end; delete from u; end\n-- x;\n 'it''s;'[a;b]\n
+> end
+> tempcreatetemptriggergafterinsertontbeginupdatetseta=casewhenathen1end
+> deletefromu
+> end--x;'it''s;'[a;b]
+< begin;\nx'00' --1; create trigger end;'\\' explain query plan create trigger g after insert on t begin select 1; end;
+> begin
+> x'00'--1;createtriggerend;'\\'explainqueryplancreatetriggergafterinsertontbeginselect1;end;
+< create temporary trigger g after delete on t begin select 1; end;$ explain select 1/`a;``b` ; 
+> createtemporarytriggergafterdeleteontbeginselect1;end
+> $explainselect1/`a;``b`
+< end ;\nend; /*
+> end
+> end
+! sin cerrar
+< `a;b`as-1; \n'\\' /*;*/ create triggeré
+> `a;b`as-1
+> '\\'/*;*/createtriggeré
+< ; begin; / end; 
+> begin
+> /end
+< create view v as select 1 ; /* c */ end -- d\n ; begin;*explain create table trigger_x(a) ;) ' 
+> createviewvasselect1
+> end--d
+> begin
+> *explaincreatetabletrigger_x(a)
+> )'
+< create table trigger_x(a) --1 #\nexplain create trigger g after insert on t begin select 1; end; /* 
+> createtabletrigger_x(a)--1#explaincreatetriggergafterinsertontbeginselect1
+> end
+! sin cerrar
+<  1 'a;b' ;\n'a;b' create trigger g after insert on t begin select 1; end\n; /* a;b */
+> 1'a;b'
+> 'a;b'createtriggergafterinsertontbeginselect1
+> end
+< end;create table trigger_x(a) ; end\n
+> end
+> createtabletrigger_x(a)
+> end
+< (; end a$b explain query plan create trigger g after insert on t begin select 1; end;$$ `a;b`\n
+> (
+> enda$bexplainqueryplancreatetriggergafterinsertontbeginselect1
+> end
+> $$`a;b`
+< "a;""b"\n-1 ñ;\né begin;\n; /* c */ end -- d\n ;' /[\n
+> "a;""b"-1ñ
+> ébegin
+> end--d
+> '/[

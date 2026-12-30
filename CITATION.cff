@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: sqlcut
+abstract: "Splits a SQL file into its statements like the official client of each database, without cutting a function, a trigger or a text: for PostgreSQL, SQLite, MySQL and MariaDB"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/sqlcut
+license: MIT
+version: 1.0.0
+date-released: "2026-12-30"
